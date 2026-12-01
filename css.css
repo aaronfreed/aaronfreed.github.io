@@ -1298,10 +1298,10 @@ th {
 	.discography .mobile70 tfoot th {
 		font-size: .56875rem;
 	}
-	.mobile80, .mobile80 td, .mobile80 th {
+	.mobile80 .smol, .mobile80 .smol td, .mobile80 .smol th {
 		font-size: .65rem;
 	}
-	.mobile90, .mobile90 td, .mobile90 th {
+	.mobile90 .smol, .mobile90 .smol td, .mobile90 .smol th {
 		font-size: .73125rem;
 	}
 	.discography .mobile50 .fixheight,

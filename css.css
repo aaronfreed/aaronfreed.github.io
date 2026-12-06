@@ -6262,6 +6262,10 @@ ul.notablemargin {
 	color: var(--heading-color);
 	text-decoration-color: var(--heading-color-translucent);
 }
+.toc-counterlinks :is(a:link, a:visited) {
+	color: var(--toc-counter);
+	text-decoration-color: var(--toc-counter-translucent);
+}
 .orangelinks :is(a:link, a:visited), :is(.orangelinks, .magentalinks, .azurelinks, .accentlinks, .hue0links, .hue30links, .hue60links, .hue90links, .hue120links, .hue150links, .hue180links, .hue210links, .hue240links, .hue270links, .hue300links, .hue330links) A:hover {
 	color: var(--link-hover);
 	text-decoration-color: var(--link-hover-translucent);

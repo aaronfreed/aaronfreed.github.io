@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en-us">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="stylesheet" type="text/css" href="css.css">
+		<script src="preferences.js" async></script>
+		<title>«Aut» seu «vel»: Quōmodo cōgitātiō bīnāria nōs dēficit («Aut» or «vel»: How binary thinking fails us)</title>
+	</head>
+	<body class="light tabular-oldstyle">
+		<header>
+			<h2 class="centred balanced-wrap petitecaps" style="padding-top: 4px; margin-bottom: 2px;" lang="lat"><em>Aut</em> seu <em>vel</em>: Quo&#772;modo co&#772;gitātio&#772; bīnāria no&#772;s dēficit</h2>
+			<h2 class="centred petitecaps" style="margin-top: 2px;"><em>(Aut</em> or <em>Vel</em>: How Binary Thinking Fails Us)</h2>
+			<h3 class="centred petitecaps">by <a href="https://aaronfreed.github.io/aboutme.html" class="weight6 noprintlink">Aaron Freed</a><span class="linktext normalcaps"> &#10216;aaronfreed.<wbr />github.<wbr />io<wbr />/aboutme.<wbr />html&#10217;</span></h3>
+		</header>
+		<main>
+			<p>In English, the word <em>or</em> serves a rather wide variety of purposes. However, most of us, when we see it in casual conversation or informal writing, generally assume that, unless otherwise specified (e.g., “and/or”, “or both”), it represents an exclusive choice.</p>
+
+			<p>This is, as it happens, the exact opposite of its usage in programming. This is how <code>a or b</code> evaluates in programming. (An exclamation point before a variable name indicates that it is false.)</p>
+
+			<div class="mobilescroll nowrap">
+				<table class="curved">
+					<thead class="centred">
+						<tr class="toc-counter">
+							<th colspan="3"><code class="weight5">a or b</code></th>
+						</tr>
+						<tr class="accent weight2">
+							<th class="rightborder"></th>
+							<th><code class="weight4">a</code></th>
+							<th><code class="weight4">!a</code></th>
+						</tr>
+					</thead>
+					<tbody class="right">
+						<tr>
+							<td class="accent weight2 rightborder"><code class="weight4">b</code></td>
+							<td><code class="weight6">true</code></td>
+							<td><code class="weight6">true</code></td>
+						</tr>
+						<tr>
+							<td class="accent weight2 rightborder"><code class="weight4">!b</code></td>
+							<td><code class="weight6">true</code></td>
+							<td><code>false</code></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+
+			<!-- <ul>
+				<li><code>true</code> if <code>a and b</code></li>
+				<li><code>true</code> if <code>(not a) and b</code></li>
+				<li><code>true</code> if <code>a and (not b)</code></li>
+				<li><code>false</code> if <code>(not b) and (not a)</code></li>
+			</ul> -->
+
+			<p>The colloquial usage of the term “or” actually corresponds much more closely to <code>a xor b</code>:</p>
+
+			<div class="mobilescroll nowrap">
+				<table class="curved">
+					<thead class="centred">
+						<tr class="toc-counter">
+							<th colspan="3"><code class="weight5">a xor b</code></th>
+						</tr>
+						<tr class="accent weight2">
+							<th class="rightborder"></th>
+							<th><code class="weight4">a</code></th>
+							<th><code class="weight4">!a</code></th>
+						</tr>
+					</thead>
+					<tbody class="right">
+						<tr>
+							<td class="accent weight2 rightborder"><code class="weight4">b</code></td>
+							<td><code>false</code></td>
+							<td><code class="weight6">true</code></td>
+						</tr>
+						<tr>
+							<td class="accent weight2 rightborder"><code class="weight4">!b</code></td>
+							<td><code class="weight6">true</code></td>
+							<td><code>false</code></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+
+			<p>Which is longhand for <code>a or b and not (a and b)</code>.</p>
+
+			<div class="mobilescroll nowrap">
+				<table class="curved">
+					<thead class="centred">
+						<tr class="toc-counter">
+							<th colspan="3"><code class="weight5">a and b</code></th>
+						</tr>
+						<tr class="accent weight2">
+							<th class="rightborder"></th>
+							<th><code class="weight4">a</code></th>
+							<th><code class="weight4">!a</code></th>
+						</tr>
+					</thead>
+					<tbody class="right">
+						<tr>
+							<td class="accent weight2 rightborder"><code class="weight4">b</code></td>
+							<td><code class="weight6">true</code></td>
+							<td><code>false</code></td>
+						</tr>
+						<tr>
+							<td class="accent weight2 rightborder"><code class="weight4">!b</code></td>
+							<td><code>false</code></td>
+							<td><code>false</code></td>
+						</tr>
+					</tbody>
+				</table>
+			</div>
+
+			<p>In short, if someone says “a or b”, we commonly assume that <code>a and b</code> is logically impossible. Which is, probably more often than not, an unwarranted assumption.</p>
+
+			<p>Light is perhaps the best example of this. Is light a particle or a wave? Answer: Yes. Which is to say: it’s both at the same time. This should be a logical impossibility, and yet what we understand of quantum physics simply would not hold if they were not both simultaneously true.</p>
+
+			<p>Latin didn’t have this problem. It had five terms for “or”. «Sive» and its <span class="dotted" title="If «seu» being an apocope of «sive» makes no sense to you, bear in mind that in Classical Latin, the letter V was actually just an alias for the letter U. In short, a more accurate way to spell «sive» would actually be «siue»; you just won’t find it in any modern Latin dictionaries under that spelling. In either case, it would be pronounced roughly “SEE-way”. «Seu» would be pronounced roughly “SAY-oo”, which may provide a bit more insight as to how you could end up with it from shortening «sive».">apocopic form «seu»&#8317;&sup1;&#8318;</span> could be interpreted either way could be used either way, depending on the context, but a few others were more specific:</p>
+
+			<ul>
+				<li>«Aut» and «-ne» were exclusive, corresponding to <code>xor</code> and the colloquial English term “either/or”. If someone said «<code>a aut b</code>», «<code>a et b</code>» (i.e., <code>a and b</code>) was ruled out as impossible. This generally covers what programmers would today call boolean variables (for instance, either a woman is pregnant <em>aut</em> she is not) or enumerators (the suit of a playing card must correspond to <code>Hearts</code>, <code>Spades</code>, <code>Diamonds</code>, <code>Clubs</code>, <em>aut</em> <code>Joker</code>).</li>
+				<li>«Vel» and «-ve» were inclusive, corresponding to <code>or</code> and our colloquial term “and/or”. «<code>a vel b</code>» would still be <code>true</code> if <code>a et b</code>.</li>
+			</ul>
+		</main>
+	</body>
+</html>

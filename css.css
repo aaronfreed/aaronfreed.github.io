@@ -1964,6 +1964,7 @@ th {
 	.nobottommarginprint {
 		margin-bottom: 0px !important;
 	}
+	ol.printspacing4 li { margin-top: 4px; margin-bottom: 4px; }
 	del {
 		text-decoration: 1px var(--main-translucent) line-through;
 	}

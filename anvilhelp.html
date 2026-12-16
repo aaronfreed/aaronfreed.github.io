@@ -42,7 +42,7 @@ function makeAllSortable(parent) {
 window.onload = function () {makeAllSortable();};
 		</script>
 	</head>
-	<body class="light">
+	<body class="light tabular-oldstyle" lang="en-us">
 
 		<header>
 			<h1 id="anvilhelp" class="petitecaps centred" style="margin-bottom: 4px;"><em>Marathon</em>: The Annotated Anvil Help Balloons</h1>
@@ -52,7 +52,7 @@ window.onload = function () {makeAllSortable();};
 
 			<p>The Anvil help balloons, collectively, make up one of three major Anvil features I&rsquo;m aware of that ShapeFusion does not currently replicate. The other two are:</p>
 
-			<ol start="2">
+			<ol class="mobileleftmargin15 printleftmargin20" start="2">
 				<li>The ability to create a new <em>Marathon Infinity</em> physics model &ndash; the &quot;<em>Marathon Infinity</em>&quot; physics model included with <em>Marathon Infinity</em> is actually a <em>Marathon 2</em> physics model. The <em>actual</em> physics for <em>Marathon Infinity</em> are available <a href="https://simplici7y.com/items/default-infinity-physics-model-2/" target="_blank">on Simplici7y</a>.</li>
 				<li>&quot;Clone into Collection&quot; for Shapes files. See the relevant section at the end of this very document for ways to approximate this. (Advance warning: They both require a fair bit of tech savvy. Sorry.)</li>
 			</ol>
@@ -61,12 +61,12 @@ window.onload = function () {makeAllSortable();};
 
 			<p>My <a href="mapmaking101.html">beginners&rsquo; mapmaking page</a> and <a href="mapmaking.html">advanced mapmaking page</a> may provide more context for much of this.</p>
 
-			<h1 id="contents">Table of Contents</h1>
-			<ol class="toclite">
+			<h1 id="contents" class="centred">Table of Contents</h1>
+			<ol class="toclite mobileleftmargin15 printleftmargin20">
 				<li><a href="#physicsmodels">Physics Models</a>
-					<ol>
+					<ol class="mobileleftmargin15 printleftmargin20">
 						<li><a href="#anvilaliens">Aliens</a>
-							<ol>
+							<ol class="mobileleftmargin15 printleftmargin20">
 								<li><a href="#alienappearance">Appearance and Sounds</a></li>
 								<li><a href="#aliencombat">Combat Settings</a></li>
 								<li><a href="#alienphysics">Physical Constants</a></li>
@@ -78,7 +78,7 @@ window.onload = function () {makeAllSortable();};
 						<li><a href="#anvilshots">Shots</a></li>
 						<li><a href="#anvilphysics">Physics</a></li>
 						<li><a href="#anvilweapons">Weapons</a>
-							<ol>
+							<ol class="mobileleftmargin15 printleftmargin20">
 								<li><a href="#weapondefinition">Weapon Definition</a></li>
 								<li><a href="#triggersettings">Trigger Settings</a></li>
 							</ol>
@@ -87,10 +87,10 @@ window.onload = function () {makeAllSortable();};
 				</li>
 				<li><a href="#anvilsounds">Sounds</a></li>
 				<li><a href="#anvilshapes">Shapes</a>
-					<ol>
+					<ol class="mobileleftmargin15 printleftmargin20">
 						<li><a href="#anvilbitmaps">Bitmaps and Color Tables</a></li>
 						<li><a href="#anvilsequences">Frames and Sequences</a>
-							<ol>
+							<ol class="mobileleftmargin15 printleftmargin20">
 								<li><a href="#sequences">Sequences</a></li>
 								<li><a href="#frames">Frames</a></li>
 							</ol>
@@ -105,18 +105,18 @@ window.onload = function () {makeAllSortable();};
 		<main>
 			<ol class="nestednumbering">
 				<li><h1 id="physicsmodels">Physics Models</h1>
-					<ol>
+					<ol class="mobileleftmargin15 printleftmargin20">
 						<li><h2 id="anvilaliens">Aliens</h2>
 						The &quot;Aliens&quot; section of the physics model stores information about all of the moving, thinking, and attacking objects in the game, such as monsters and BOBs.
-							<ol>
+							<ol class="mobileleftmargin15 printleftmargin20">
 								<li><h3 id="alienappearance">Appearance and Sounds</h3>
-									<ul>
+									<ul class="mobileleftmargin15 printleftmargin20">
 										<li><strong>Appearance:</strong> The appearance of a character is determined by a graphic collection index, a color table index, and a list of sequence IDs. Select each edit field for more information.
-											<ul>
+											<ul class="mobileleftmargin15 printleftmargin20">
 												<li><strong>Graphic Collection:</strong> The Graphic Collection must be a number between 0 and 31. It indicates which collection of graphics in the Shapes file will be used to draw this character. To preview the graphics collections, open a Shapes file.</li>
 												<li><strong>Color Table:</strong> The Color Table must be a number between 0 and the number of tables defined for this collection. It indicates which collection of colors will be used to draw this character. To preview the color tables and graphics, open a Shapes file.</li>
 												<li><strong>Sequence IDs:</strong> Each type of character behavior may have a unique Sequence ID to describe the animation that Marathon should play during the character&apos;s action. To preview Sequences, open a Shapes file.
-													<ul>
+													<ul class="mobileleftmargin15 printleftmargin20">
 														<li><strong>Hit:</strong> This animation sequence will be played whenever the character takes damage from a projectile. To not display any animation when the character is hit, enter &minus;1.</li>
 														<li><strong>Hard Dying:</strong> This animation sequence will be played whenever the character&apos;s vitality falls below 0 due to massive, or explosive, damage. When it completes, the character will become &quot;Dead.&quot; To not display a Dying animation, enter &minus;1.</li>
 														<li><strong>Soft Dying:</strong> This animation sequence will be played whenever the character&apos;s vitality falls below 0 due to non-explosive damage. When it completes, the character will become &quot;Dead.&quot; To not display a Dying animation, enter &minus;1.</li>
@@ -131,7 +131,7 @@ window.onload = function () {makeAllSortable();};
 											</ul>
 										</li>
 										<li><strong>Sounds:</strong> Not all of the sounds related to a character are stored in the Physics Model; each sequence may optionally contain up to three other sounds. To edit these sounds, open a Shapes file.
-											<ul>
+											<ul class="mobileleftmargin15 printleftmargin20">
 												<li><strong>Activation:</strong> This sound will be played whenever the character becomes active.</li>
 												<li><strong>Friendly Activation:</strong> This sound will be played when a character friendly to the player decides that the player is no longer friendly and should become dogmeat. <em>[This can also apply if the character turns on a non-player - for instance, a monster marked as Berserker will play this when it goes berserk, regardless of whether it turned on the player specifically. -Ed.]</em></li>
 												<li><strong>Clear:</strong> This sound is played when a character can find no more enemies in range. <em>[But only if they are set to teleport out. -Ed.]</em></li>
@@ -147,11 +147,11 @@ window.onload = function () {makeAllSortable();};
 									</ul>
 								<p class="sectionbreak noprint"><a href="#top">Back to top</a> &middot; <a href="#toc">Table of contents</a> &middot; <a href="mapmaking101.html">Mapmaking (basic)</a> &middot; <a href="mapmaking.html">Mapmaking (advanced)</a> &middot; <a href="aboutme.html">Contact me</a> &middot; <a href="index.html">Website index</a></p></li>	
 								<li><h3 id="aliencombat">Combat Settings</h3>
-									<ul>
+									<ul class="mobileleftmargin15 printleftmargin20">
 										<li><strong>Attack Frequency:</strong> The attack frequency indicates how often the character will launch an attack (but not how many projectiles will be fired during that attack). The value measures the number of ticks between attacks (where 1 tick = 1/30th of a second).</li>
 										<li><strong>Melee Attack:</strong> The character will use its melee attack if it is within the melee attack range of the character and a melee attack exists (note that if the Chooses Weapon Randomly flag is checked the character will choose an attack at random).</li>
 										<li><strong>Ranged Attack:</strong> The character will use its ranged attack if it is not within the melee attack range of the character and a ranged attack exists (note that if the Chooses Weapon Randomly flag is checked the character will choose an attack at random).
-											<ul>
+											<ul class="mobileleftmargin15 printleftmargin20">
 												<li><strong>Type:</strong> The attack type corresponds to a projectile type (see the Shots section of the model) which will be created when the character attacks.</li>
 												<li><strong>Repetitions:</strong> When the attack is launched, the character will create a number of projectiles equal to the attack repetitions value. <em>[This varies depending on difficulty setting, as <a href="https://github.com/Aleph-One-Marathon/alephone/wiki/Changes-Based-on-Difficulty">the Aleph One GitHub wiki</a> explains; the number of repetitions is halved on Kindergarten and Easy and reduced by one on Normal. Characters&apos; alignment and the &quot;Alien&quot; setting appear to have no effect on this behavior. -Ed.]</em></li>
 												<li><strong>Error:</strong> The attack error will be added randomly in plus or minus degrees (out of 512) to each attack launched by the character.</li>
@@ -163,7 +163,7 @@ window.onload = function () {makeAllSortable();};
 											</ul>
 										</li>
 										<li><strong>Shrapnel:</strong> If a shrapnel radius and shrapnel type are provided, the character will inflict damage on nearby characters when it dies.
-											<ul>
+											<ul class="mobileleftmargin15 printleftmargin20">
 												<li><strong>Shrapnel Radius:</strong> The shrapnel radius acts like the area of effect of a projectile. Every character within the radius of the character when it dies will suffer the damage described below.</li>
 												<li><strong>Damage Type:</strong> The damage type must be specified so that immunities and weaknesses can be applied to whatever the shrapnel hits. To change immunities and weaknesses, edit the Monsters section of the model.</li>
 												<li><strong>Alien Damage:</strong> If the shrapnel damage is inflicted by the aliens, Marathon needs to know so that it can make the Kindergarten and Easy levels easier, and the Major Damage and Total Carnage levels harder. <em>[The latter part of this is incorrect &ndash; Alien damage does not increase above Normal. -Ed.]</em></li>
@@ -173,7 +173,7 @@ window.onload = function () {makeAllSortable();};
 											</ul>
 										</li>
 										<li><strong>Impact Effects:</strong> Impact effects are played when the character suffers damage from a projectile. The melee impact effect is used only for projectiles that have the &apos;melee&apos; flag set.
-											<ul>
+											<ul class="mobileleftmargin15 printleftmargin20">
 												<li><strong>Ranged:</strong> When the character is hit by a ranged projectile (that is, any projectile that does not have the &apos;melee&apos; flag set), this effect, if one is specified, will be played.</li>
 												<li><strong>Melee:</strong> When the character is hit by a melee projectile (that is, any projectile that has the &apos;melee&apos; flag set), this effect, if one is specified, will be played.</li>
 											</ul>
@@ -181,12 +181,12 @@ window.onload = function () {makeAllSortable();};
 									</ul>
 								<p class="sectionbreak noprint"><a href="#top">Back to top</a> &middot; <a href="#toc">Table of contents</a> &middot; <a href="mapmaking101.html">Mapmaking (basic)</a> &middot; <a href="mapmaking.html">Mapmaking (advanced)</a> &middot; <a href="aboutme.html">Contact me</a> &middot; <a href="index.html">Website index</a></p></li>	
 								<li><h3 id="alienphysics">Physical Constants</h3>
-									<ul>
+									<ul class="mobileleftmargin15 printleftmargin20">
 										<li><strong>Vitality:</strong> The vitality of the character measures how much damage it can endure before dying. Any projectile, polygon effect, or shrapnel effect that causes damage to the character decreases this value.</li>
 										<li><strong>Radius:</strong> The radius of the character measures how narrow a gap in the map it can pass through and need not match the radius of the graphic used to draw it.</li>
 										<li><strong>Height:</strong> The height of the character measures how short a window in the map it can pass through and need not match the height of the graphic used to draw.</li>
 										<li><strong>Movement:</strong> The constants in this section determine how the character moves around the map.
-											<ul>
+											<ul class="mobileleftmargin15 printleftmargin20">
 												<li><strong>Speed:</strong> Characters always move at the same speed <em>[on the same difficulty setting if their &quot;Alien&quot; flag is set; on any difficulty setting if it isn&apos;t -Ed.]</em>. Note that to translate a player speed (as in a Physics record) to a character speed, multiply by 512.</li>
 												<li><strong>Terminal Velocity:</strong> The terminal velocity measures the maximum rate at which the character can move through space, as when falling.</li>
 												<li><strong>Gravity:</strong> The gravity field measures how quickly the character will fall when it is no longer suspended by its own motion.</li>
@@ -198,7 +198,7 @@ window.onload = function () {makeAllSortable();};
 											</ul>
 										</li>
 										<li><strong>Perception:</strong> The constants in this section determine how well the character can detect and track other characters on the map.
-											<ul>
+											<ul class="mobileleftmargin15 printleftmargin20">
 												<li><strong>Visual Range:</strong> The visual range is maximum range at which the character can become aware of another character&apos;s presence on the map, assuming that the intervening polygons are lit. <em>[As far as I can tell, this is incorrect: its dependent clause should be struck and replaced with &quot;if the character is not invisible.&quot; -Ed.]</em></li>
 												<li><strong>Dark Visual Range:</strong> The dark visual range is maximum range at which the character can become aware of another characters presence on the map, if the intervening polygons are not lit. <em>[As far as I can tell, this is also incorrect: its dependent clause should be struck and replaced with &quot;if the character is invisible&quot;, just in case that wasn&apos;t already obvious from my previous note. -Ed.]</em></li>
 												<li><strong>Intelligence:</strong> Intelligence measures the maximum number of polygons through which the character &quot;keep a lock&quot; on an enemy character and continue to follow and attack it. <em>[Setting this above 8 seems to cause some serious issues. Don&apos;t do it. -Ed.]</em></li>
@@ -210,12 +210,12 @@ window.onload = function () {makeAllSortable();};
 									</ul>
 								<p class="sectionbreak noprint"><a href="#top">Back to top</a> &middot; <a href="#toc">Table of contents</a> &middot; <a href="mapmaking101.html">Mapmaking (basic)</a> &middot; <a href="mapmaking.html">Mapmaking (advanced)</a> &middot; <a href="aboutme.html">Contact me</a> &middot; <a href="index.html">Website index</a></p></li>	
 								<li><h3 id="alienbehavior">Behavior Settings</h3>
-									<ul>
+									<ul class="mobileleftmargin15 printleftmargin20">
 										<li><strong>Class:</strong> Every character has a &quot;Class&quot; which is used to determine friend and enemy relationships between the character and the other targets on the map.</li>
 										<li><strong>Friends:</strong> Any character class that is checked here will be treated as a &quot;Friend.&quot; The character will not attack friends and will not attack a friend that accidentally hits it.</li>
 										<li><strong>Enemies:</strong> Any character class that is checked here will be treated as an &quot;Enemy.&quot; The character will immediately attack enemies and will move to decrease the range to any enemy that it is aware of.</li>
 										<li><strong>Flags:</strong> The flags are used to activate a range of useful and interesting behaviors on each character. Some of them require additional numeric fields to be set.
-											<ul>
+											<ul class="mobileleftmargin15 printleftmargin20">
 												<!--<li>The omniscient flag is used internally by Marathon. You cannot change its value. <em>[I have never seen this flag, but it&apos;s in the help strings, so I listed it here. -Ed.]</em></li>-->
 												<li><strong>Flies:</strong> If this flag is set, the character can change its height at will instead of staying on the floor.</li>
 												<li><strong>Is Alien:</strong> If this flag is set, Marathon will make this monster tougher on hard difficulty settings and wimpier on easy difficulty settings. <em>[The Aleph One wiki has a <a href="https://github.com/Aleph-One-Marathon/alephone/wiki/Changes-Based-on-Difficulty" target="_blank">complete list of changes</a>. -Ed.]</em></li>
@@ -249,7 +249,7 @@ window.onload = function () {makeAllSortable();};
 									</ul>
 								<p class="sectionbreak noprint"><a href="#top">Back to top</a> &middot; <a href="#toc">Table of contents</a> &middot; <a href="mapmaking101.html">Mapmaking (basic)</a> &middot; <a href="mapmaking.html">Mapmaking (advanced)</a> &middot; <a href="aboutme.html">Contact me</a> &middot; <a href="index.html">Website index</a></p></li>	
 								<li><h3 id="alienimmunities">Immunities and Weaknesses</h3>
-									<ul>
+									<ul class="mobileleftmargin15 printleftmargin20">
 										<li><strong>Immunities:</strong> If a character is marked &quot;Immune&quot; to a type of damage, it will suffer no loss of vitality when it is hit by a projectile or shrapnel effect inflicting that class of damage. <em>[It will also not get angry at any monster or player that hits it with said damage type. -Ed.]</em></li>
 										<li><strong>Weaknesses:</strong> If a character is marked &quot;Weak&quot; to a type of damage, it will suffer a much greater loss of vitality when it is hit by a projectile or shrapnel effect inflicting that class of damage. <em>[Specifically, twice as much. Also, in </em>Marathon 2<em> and </em>Marathon Infinity<em>, if a monster dies to one of its weaknesses, it undergoes its hard death sequence unless &quot;<strong>(M1) Weaknesses Cause Soft Death</strong>&quot; is checked under &quot;<strong>Behavior Settings</strong>&quot;. -Ed.]</em></li>
 										<li><strong>Explosion:</strong> Explosion damage is specified by the Damage Type field of a projectile or shrapnel effect.</li>
@@ -273,8 +273,10 @@ window.onload = function () {makeAllSortable();};
 										<li><strong>Suffocation:</strong> Suffocation damage is specified by the Damage Type field of a projectile or shrapnel effect, or whenever the player runs out of oxygen.</li>
 										<li><strong>Goo:</strong> Goo explosion damage is specified by the Damage Type field of a projectile or shrapnel effect, or by a Goo map polygon <em>[more precisely, either by goo or by a Major Ouch polygon, unless these have been customized using MML -Ed.]</em>.</li>
 										<li><strong>Energy Drain:</strong> Energy Drain damage is specified by the Damage Type field of a projectile or shrapnel effect. <em>[Damage of this type can strip a player&apos;s shields to 0, but it cannot actually kill them. -Ed.]</em></li>
-										<li><strong>Oxygen Drain:</strong> Oxygen Drain damage is specified by the Damage Type field of a projectile or shrapnel effect. <em>[Damage of this type can strip a player&apos;s oxygen to 0, but it cannot actually kill them. If you need to kill a player once their oxygen would fall below 0, make sure to include Lua code along these lines:
-		<pre>function Triggers.player_damaged(p, aggressor_player, aggressor_monster,
+										<li>
+											<p><strong>Oxygen Drain:</strong> Oxygen Drain damage is specified by the Damage Type field of a projectile or shrapnel effect. <em>[Damage of this type can strip a player&apos;s oxygen to 0, but it cannot actually kill them. If you need to kill a player once their oxygen would fall below 0, make sure to include Lua code along these lines:</em></p>
+<div class="mobilescroll">
+		<em><pre>function Triggers.player_damaged(p, aggressor_player, aggressor_monster,
 damage_type, damage_amount, projectile)
     -- manually kill player if oxygen drain should reduce oxygen below 0
     if damage_type == &quot;oxygen drain&quot; then
@@ -294,8 +296,9 @@ function Triggers.postidle()
         -- know what their oxygen levels were before oxygen drain damage
         p._previous_oxygen = p.oxygen
     end
-end</pre>
-										If you already have <code>Triggers.player_damaged</code> or <code>Triggers.postidle</code> functions, make sure to rename variables as needed and integrate the above code into said functions. Additionally, if you directly edit players&apos; oxygen values in any of your Lua scripts, you may need to implement similar code for those as well. -Ed.]</em></li>
+end</pre></em></div>
+											<p><em>If you already have <code>Triggers.player_damaged</code> or <code>Triggers.postidle</code> functions, make sure to rename variables as needed and integrate the above code into said functions. Additionally, if you directly edit players&apos; oxygen values in any of your Lua scripts, you may need to implement similar code for those as well. -Ed.]</em></p>
+										</li>
 										<li><strong>Drone Bolt:</strong> Drone Bolt damage is specified by the Damage Type field of a projectile or shrapnel effect.</li>
 										<li><strong>Shotgun:</strong> Shotgun damage is specified by the Damage Type field of a projectile or shrapnel effect.</li>
 									</ul>
@@ -304,7 +307,7 @@ end</pre>
 						<p class="sectionbreak noprint"><a href="#top">Back to top</a> &middot; <a href="#toc">Table of contents</a> &middot; <a href="mapmaking101.html">Mapmaking (basic)</a> &middot; <a href="mapmaking.html">Mapmaking (advanced)</a> &middot; <a href="aboutme.html">Contact me</a> &middot; <a href="index.html">Website index</a></p></li>	
 						<li><h2 id="anvileffects">Effects</h2>
 						The &quot;Effects&quot; section of the physics model stores information about small animated effects, such as explosions and splashes.
-							<ul>
+							<ul class="mobileleftmargin15 printleftmargin20">
 								<li><strong>Graphic Collection:</strong> The Graphic Collection must be a number between 0 and 31. It indicates which collection of graphics in the Shapes file will be used to draw this effect. To preview the graphics collections, open a Shapes file.</li>
 								<li><strong>Color Table:</strong> The Color Table must be a number between 0 and the number of tables defined for this collection. It indicates which collection of colors will be used to draw this effect. To preview the color tables and graphics, open a Shapes file.</li>
 								<li><strong>Sequence:</strong> The sequence specified here will be played from the specified graphic collection using the specified color table.</li>
@@ -320,7 +323,7 @@ end</pre>
 						<p class="sectionbreak noprint"><a href="#top">Back to top</a> &middot; <a href="#toc">Table of contents</a> &middot; <a href="mapmaking101.html">Mapmaking (basic)</a> &middot; <a href="mapmaking.html">Mapmaking (advanced)</a> &middot; <a href="aboutme.html">Contact me</a> &middot; <a href="index.html">Website index</a></p></li>	
 						<li><h2 id="anvilshots">Shots</h2>
 						The &quot;Shots&quot; section of the physics model stores information about objects that are fired by weapons or monsters and that travel until they hit a target.
-							<ul>
+							<ul class="mobileleftmargin15 printleftmargin20">
 								<li><strong>Graphic Collection:</strong> The Graphic Collection must be a number between 0 and 31. It indicates which collection of graphics in the Shapes file will be used to draw this projectile. Note that 31 is used as a special value for &quot;no graphics&quot;.</li>
 								<li><strong>Color Table:</strong> The Color Table must be a number between 0 and the number of tables defined for this collection. It indicates which collection of colors will be used to draw this projectile. Note that if no graphic is to appear you should enter the value 7.</li>
 								<li><strong>Sequence ID:</strong> The Sequence ID must be the number of a sequence in the graphic collection specified above. It determines which sequence will be used to draw the projectile. To preview sequences, open a Shapes file.</li>
@@ -344,7 +347,7 @@ end</pre>
 								<li><strong>Maximum contrails:</strong> If this field is not &minus;1, it will be used as the maximum number of contrails created by the projectile.</li>
 								<li><strong>Media impact:</strong> This field may specify a type of projectile that will immediately hit the player if the specified projectile is used under media (i.e. when a fusion gun is fired under water).</li>
 								<li><strong>Flags:</strong> The flags are used to activate a range of useful and interesting behaviors on each projectile. Some of them require additional numeric fields to be set.
-									<ul>
+									<ul class="mobileleftmargin15 printleftmargin20">
 										<li><strong>Guided:</strong> If the guided flag is activated, the projectile will seek out a player if it is fired by a monster. It has no effect for projectiles created by the player.</li>
 										<li><strong>Stop when animation loops:</strong> If this box is checked, when the shot&apos;s sequence reaches its loop frame, the effect will end. If this box is not checked the sequence will loop until the shot hits a target.</li>
 										<li><strong>Persistent:</strong> If this box is checked, the shot will stop moving and doing damage when it hits a target, but will not disappear until its sequence completes.</li>
@@ -373,7 +376,7 @@ end</pre>
 						<p class="sectionbreak noprint"><a href="#top">Back to top</a> &middot; <a href="#toc">Table of contents</a> &middot; <a href="mapmaking101.html">Mapmaking (basic)</a> &middot; <a href="mapmaking.html">Mapmaking (advanced)</a> &middot; <a href="aboutme.html">Contact me</a> &middot; <a href="index.html">Website index</a></p></li>	
 						<li><h2 id="anvilphysics">Physics</h2>
 						The &quot;Physics&quot; section of the physics model stores information about basic constants of the simulation, such as gravity and the player&apos;s top speed.
-							<ul>
+							<ul class="mobileleftmargin15 printleftmargin20">
 								<li><strong>Max. forward velocity:</strong> Maximum forward velocity is the maximum speed that the player may move when the forward key is pressed.</li>
 								<li><strong>Max. backward velocity:</strong> Max backward velocity is the maximum speed that the player may move when the backward key is pressed.</li>
 								<li><strong>Max. perpendicular velocity</strong>: Max perpendicular velocity is the maximum speed for side-step movement by the player.</li>
@@ -404,13 +407,13 @@ end</pre>
 						<p class="sectionbreak noprint"><a href="#top">Back to top</a> &middot; <a href="#toc">Table of contents</a> &middot; <a href="mapmaking101.html">Mapmaking (basic)</a> &middot; <a href="mapmaking.html">Mapmaking (advanced)</a> &middot; <a href="aboutme.html">Contact me</a> &middot; <a href="index.html">Website index</a></p></li>	
 						<li><h2 id="anvilweapons">Weapons</h2>
 						The &quot;Weapons&quot; section of the physics model stores information about the weapons that players may pick up and use, such as shot type, ammunition, and sounds.
-							<ol>
+							<ol class="mobileleftmargin15 printleftmargin20">
 								<li><h3 id="weapondefinition">Weapon Definition</h3>
-									<ul>
+									<ul class="mobileleftmargin15 printleftmargin20">
 										<li><strong>Item Type:</strong> This field establishes the connection between a type of item (that can be in the map) and a weapon class.</li>
 										<li><strong>Weapon Class:</strong> Melee weapons always use the melee impact effect. Single function weapons fire the main trigger on both keys. Dual function weapons can &quot;charge&quot; to perform their secondary trigger. Two-fisted weapons can be used two at once. Multipurpose weapons have two separate ammo types.</li>
 										<li><strong>Appearance:</strong> The constants here determine how the weapon will be drawn when the player is holding it.
-											<ul>
+											<ul class="mobileleftmargin15 printleftmargin20">
 												<li><strong>Graphic Collection:</strong> The Graphic Collection must be a number between 0 and 31. It indicates which collection of graphics in the Shapes file will be used to draw this weapon. To preview the graphics collections, open a Shapes file.</li>
 												<li><strong>Color Table:</strong> The Color Table must be a number between 0 and the number of tables defined for this collection. It indicates which collection of colors will be used to draw this weapon. To preview the color tables and graphics, open a Shapes file.</li>
 												<li><strong>Idle:</strong> The idle sequence ID will be used to draw the weapon whenever it is not firing, reloading, or charging. <em>[Note that idle sequences using more than one frame are bugged, and I do not recommend using them. -Ed.]</em></li>
@@ -422,7 +425,7 @@ end</pre>
 											</ul>
 										</li>
 										<li><strong>Height and Idle</strong>
-											<ul>
+											<ul class="mobileleftmargin15 printleftmargin20">
 												<li><strong>Idle Height:</strong> The height at which the weapon idles is determined by this field. It is highly dependent on the size and origin of the idle graphic frames and should not be changed unless you are also changing the idle graphic.</li>
 												<li><strong>Bob Amplitude:</strong> The degree of vertical &quot;bob,&quot; or movement with the player&apos;s steps, that the weapon exhibits, is set here.</li>
 												<li><strong>Kick Height:</strong> The kick height is added to the idle height of the weapon to find the starting position for the &quot;firing&quot; sequence.</li>
@@ -432,7 +435,7 @@ end</pre>
 											</ul>
 										</li>
 										<li><strong>Timing:</strong> All of the times given here are measured in ticks (1/30ths of a second).
-											<ul>
+											<ul class="mobileleftmargin15 printleftmargin20">
 												<li><strong>Ready time:</strong> The &quot;ready time&quot; is the number of ticks required to bring the weapon from un-ready to ready-to-fire status.</li>
 												<li><strong>Await reload:</strong> The &quot;await reload&quot; time is the number of ticks required after the last shot from a clip is fired before the &quot;reloading&quot; sequence is begun. Once the &quot;reloading&quot; sequence has begun the player cannot change weapons.</li>
 												<li><strong>Loading:</strong> The &quot;loading&quot; time is the number of ticks required to load a new clip into the weapon (either primary or secondary trigger).</li>
@@ -443,7 +446,7 @@ end</pre>
 											</ul>
 										</li>
 										<li><strong>Flags: </strong> The flags are used to activate a range of useful and interesting behaviors on each weapon. Some of them require additional fields to be set.
-											<ul>
+											<ul class="mobileleftmargin15 printleftmargin20">
 												<li><strong>Automatic:</strong> If the automatic flag is set, the weapon will continue to fire as long as the firing key is held down. Note that shots will fire only <del>a</del> <em>[as -Ed.]</em> rapidly as the firing sequence can be played.</li>
 												<li><strong>Disappears after use:</strong> If the disappears after use flag is set, the weapon will disappear when it runs out of ammunition.</li>
 												<li><strong>Plays instant shell casing sound:</strong> If this flag is set, the weapon will play a shell casing sound at the same time as the firing sound.</li>
@@ -461,13 +464,13 @@ end</pre>
 
 								<p class="sectionbreak noprint"><a href="#top">Back to top</a> &middot; <a href="#toc">Table of contents</a> &middot; <a href="mapmaking101.html">Mapmaking (basic)</a> &middot; <a href="mapmaking.html">Mapmaking (advanced)</a> &middot; <a href="aboutme.html">Contact me</a> &middot; <a href="index.html">Website index</a></p></li>
 								<li><h3 id="triggersettings">Trigger Settings</h3>
-									<ul>
+									<ul class="mobileleftmargin15 printleftmargin20">
 										<li><strong>Main/Secondary Triggers:</strong> Whenever a weapon is fired, Marathon will use the information in a trigger record to create the appropriate effect. Note that the secondary trigger information will not be used unless the weapon is a multi-purpose or dual-purpose weapon.</li>
 										<li><strong>Projectile:</strong> The type of projectile that will be created when the trigger fires is indicated here. To change projectile statistics, edit the &quot;Shots&quot; section of the model.</li>
 										<li><strong>Rounds/magazine:</strong> The number of shots available per clip of ammunition is set here. Note that Marathon may not be able to draw the graphic for remaining ammo if you set this number higher than the default, but that the ammo will still be available.</li>
 										<li><strong>Ammo type:</strong> Select the item class that is used to re-arm the trigger here.</li>
 										<li><strong>Sounds:</strong> Each trigger may have a custom set of sounds for its behavior set here. Note that unlike many other Marathon behaviors, the graphic sequences are not used to store weapon sounds, as different sounds are needed for each trigger.
-											<ul>
+											<ul class="mobileleftmargin15 printleftmargin20">
 												<li><strong>Firing:</strong> This sound will be played whenever the weapon fires.</li>
 												<li><strong>Click:</strong> This sound will be played if the weapon is fired without sufficient ammunition.</li>
 												<li><strong>Charging:</strong> This sound will be played if the weapon is a dual-purpose weapon during the charging time.</li>
@@ -495,7 +498,7 @@ end</pre>
 				
 				<li><h1 id="anvilsounds">Sounds</h1>
 				Each Sound may contain up to 5 permutations. You may select the Sound to edit from this menu and then select a permutation from the list box, below.
-				<ul>
+				<ul class="mobileleftmargin15 printleftmargin20">
 					<li><strong>8-Bit:</strong> Check this button to listen to and edit the 8-bit (lower-quality, smaller) sounds. <em>[Note that &quot;8-bit&quot; and &quot;16-bit&quot; slots are </em>just names<em>. It&apos;s entirely possible to put 16-bit sounds into both, or 8-bit sounds into both, or a 16-bit sample in the 8-bit slot and an 8-bit sample in the 16-bit slot (why would you do this? Please don&apos;t do this). If a sound is present in only the &quot;8-bit&quot; slot and the player has 16-bit sound sources selected, Aleph One plays the sound in the &quot;8-bit&quot; slot. If both are present, it plays the sound in the &quot;16-bit&quot; slot. If a sound is only present in the &quot;16-bit&quot; slot and the player has 8-bit sound sources selected, the game won&apos;t play a sound. Thus, I </em>strongly recommend always<em> including sounds in the &quot;8-bit&quot; slot. -Ed.]</em></li>
 					<li><strong>16-Bit:</strong> Check this button to listen to and edit the 16-bit (high-quality, larger) sounds. <em>[Again, these are </em>just names<em>; see my note directly above for more. -Ed.]</em></li>
 					<li><strong>List Box:</strong> This list box displays a list of the permutations assigned to the current sound, above. You may change or insert new sounds by choosing &quot;Insert Permutation&quot; from the Sounds menu.</li>
@@ -514,11 +517,11 @@ end</pre>
 				<p class="sectionbreak noprint"><a href="#top">Back to top</a> &middot; <a href="#toc">Table of contents</a> &middot; <a href="mapmaking101.html">Mapmaking (basic)</a> &middot; <a href="mapmaking.html">Mapmaking (advanced)</a> &middot; <a href="aboutme.html">Contact me</a> &middot; <a href="index.html">Website index</a></p></li>
 
 				<li><h1 id="anvilshapes">Shapes</h1>
-					<ol>
+					<ol class="mobileleftmargin15 printleftmargin20">
 
 						<li><h2 id="anvilbitmaps">Bitmaps and Color Tables</h2>
 							The Bitmaps fields of a Shape file contain the actual image data for the shapes and the color tables used to draw them. You may insert new shapes or change color tables by changing the Bitmaps records.
-							<ul>
+							<ul class="mobileleftmargin15 printleftmargin20">
 								<li><strong>Display:</strong> Choose &quot;Bitmaps&quot; from this menu to view and edit the bitmaps for this collection, or &quot;Color Tables&quot; to view and edit the color tables for the collection.</li>
 								<li><strong>Bitmaps:</strong> These are the bitmaps stored in the current collection. Click on one of them and choose Paste from the Edit menu to insert a new graphic, or choose &quot;Import PICT&quot; from the Shape menu to load a PICT graphic.</li>
 								<li><strong>Color Table:</strong> Choose the color table you want to view the current bitmaps with from this menu.</li>
@@ -526,10 +529,10 @@ end</pre>
 						<p class="sectionbreak noprint"><a href="#top">Back to top</a> &middot; <a href="#toc">Table of contents</a> &middot; <a href="mapmaking101.html">Mapmaking (basic)</a> &middot; <a href="mapmaking.html">Mapmaking (advanced)</a> &middot; <a href="aboutme.html">Contact me</a> &middot; <a href="index.html">Website index</a></p></li>	
 						<li><h2 id="anvilsequences">Frames and Sequences</h2>
 						The Sequences fields of a Shape file contain the lists of frames that are used to animate objects during the game and draw them from multiple perspectives. They also contain information about synchronized sounds to be played during the sequences.
-							<ol>
+							<ol class="mobileleftmargin15 printleftmargin20">
 								<li><h3 id="sequences">Sequences</h3>
 									Frames and Views are organized into Sequences, which is a single action taken by a Marathon character, weapon, or effect. You may edit the sequences here.
-									<ul>
+									<ul class="mobileleftmargin15 printleftmargin20">
 										<li><strong>Collection:</strong> Select a graphic collection to edit from this menu. Note that not all of the fields visible in the Sequences editor will apply to all collections (especially walls and landscapes).</li>
 										<li><strong>Scale Factor:</strong> If a given sequence does not specify a scale factor, the scale factor given here will be used to scale up the graphics for that collection. <em>[In ShapeFusion, the scale factor must be specified, or it will default to 0 and not display the graphic. Moreover, due to a bug, it sometimes shows you the default scale factor for a new frame for which it hasn&apos;t inserted said scale factor. You should always specify this manually when inserting a new frame. -Ed.]</em></li>
 										<li><strong>Sequence:</strong> Select a sequence from the list box to edit it.</li>
@@ -549,7 +552,7 @@ end</pre>
 									</ul>
 								<p class="sectionbreak noprint"><a href="#top">Back to top</a> &middot; <a href="#toc">Table of contents</a> &middot; <a href="mapmaking101.html">Mapmaking (basic)</a> &middot; <a href="mapmaking.html">Mapmaking (advanced)</a> &middot; <a href="aboutme.html">Contact me</a> &middot; <a href="index.html">Website index</a></p></li>	
 								<li><h3 id="frames">Frames</h3>
-									<ul>
+									<ul class="mobileleftmargin15 printleftmargin20">
 										<li>Select a frame from the list here. To create new frames, you must extend the views of a sequence. <em>[This is not true in ShapeFusion, wherein you must create frames independently of sequences. -Ed.]</em></li>
 										<li><strong>X-mirror:</strong> If x-mirroring is activated, the frame will be drawn with left and right reversed.</li>
 										<li><strong>Y-mirror:</strong> If y-mirroring is activated, the frame will be drawn with top and bottom reversed.</li>

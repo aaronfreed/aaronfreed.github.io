@@ -1362,6 +1362,8 @@ th {
 	blockquote.mobilerightmargin0 {
 		margin-right: 0px;
 	}
+	.forgemanual blockquote {margin: 4px 15px;}
+
 	.mobilealignleft,
 	.right.mobilealignleft,
 	.centred.mobilealignleft,
@@ -1594,6 +1596,8 @@ th {
 	.screen800 {
 		width: 800px;
 	}
+
+	.forgemanual blockquote {margin: 4px 30px;}
 }
 @media screen and (width > 800px), print {
 	blockquote:not(.notopmargin, .margintop2, .margintop3, .margintop4, .margintop6, .margintop8, .margintop10, .margintop12, .margintop15, .margintop16, .margintop18, .margintop20, .margintop30, .margintop40, .margintop50, .margintop60, .margintop90, .speaker) {
@@ -2576,6 +2580,7 @@ th {
 		font-size: 1.2rem;
 	}
 
+	.forgemanual blockquote {margin: 4px 20px;}
 
 }
 @media screen {
@@ -4728,7 +4733,7 @@ ol.songtranslations > li > ol > li > ol.greekmovement > li::before {
 /* a bunch of weird stuff for the Forge manual table of contents */
 .forgecontents ol.toc > li {
 	font-size: 1.25rem;
-	line-height: 1.25rem;
+	line-height: 1.875rem;
 	font-weight: var(--weight8);
 	text-decoration-thickness: 2.25px;
 }
@@ -4746,7 +4751,7 @@ ol.songtranslations > li > ol > li > ol.greekmovement > li::before {
 	font-weight: var(--weight6);
 	text-decoration-thickness: 2px;
 	font-size: 1.125rem;
-	line-height: 1.25rem;
+	line-height: 1.6875rem;
 }
 .forgecontents ol.toc > li > ol > li::marker {
 	font-weight: var(--weight6);
@@ -4756,7 +4761,7 @@ ol.songtranslations > li > ol > li > ol.greekmovement > li::before {
 	counter-reset: i3;
 	font-weight: var(--weight4);
 	text-decoration-thickness: 1.5px;
-	line-height: 1.25rem;
+	line-height: 1.5rem;
 }
 .forgecontents ol.toc > li > ol > li > ol :is(li a:link, li a:visited, li)
 {
@@ -5427,7 +5432,6 @@ thead tr.freshprince th {
 .forgemanual td :where(p, blockquote):last-child {
 	margin-bottom: 0px;
 }
-.forgemanual blockquote {margin: 4px 30px;}
 
 .integer,
 .decimal,

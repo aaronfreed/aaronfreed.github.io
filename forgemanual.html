@@ -75,7 +75,7 @@ window.onload = function () {makeAllSortable();};
 				</li>
 			</ol>
 		</li>
-		<li class="light"><a href="forgetutorial1.html#tutorial1">Tutorial One: A Simple Two-Polygon Room</a>
+		<li class="light"><a href="forgetutorial1.html#tutorial1">Tutorial One: A Simple Two-Poly<span class="nodesktop">&shy;</span>gon Room</a>
 			<ol>
 				<li class="light"><a href="forgetutorial1.html#worldunits">World Units Explained</a></li>
 				<li class="light"><a href="forgetutorial1.html#letsmakealevel">Let&rsquo;s Make a Level!</a></li>
@@ -115,7 +115,7 @@ window.onload = function () {makeAllSortable();};
 			<p>A collection of levels and/or network levels that have been &lsquo;merged&rsquo; into a single, stand-alone collection.</p>
 
 		<h3 id="mergedef">Merge (Merging)</h3>
-			<p>The process of stringing together a collection of levels, like the map included with the <em>Infinity</em> application. In addition, a merged map may contain terminal text, terminal pictures, and for <em>Marathon Infinity</em> levels, level-specific physics models. <blockquote><em>[This is one of the few things you would use Atque to do rather than Weland. &ndash;&#8288;Ed.]</em></blockquote></p>
+			<p>The process of stringing together a collection of levels, like the map included with the <em>Infinity</em> application. In addition, a merged map may contain terminal text, terminal pictures, and for <em>Marathon In<span class="nodesktop">&shy;</span>fi<span class="nodesktop">&shy;</span>ni<span class="nodesktop">&shy;</span>ty</em> levels, level-specific physics models. <blockquote><em>[This is one of the few things you now do in Atque rather than Weland. &ndash;&#8288;Ed.]</em></blockquote></p>
 
 		<p class="sectionbreak noprint"><a href="#top">Back to top</a> &middot; <a href="#toc">Table of contents</a> &middot; <a href="mapmaking101.html">Mapmaking (basic)</a> &middot; <a href="mapmaking.html">Mapmaking (advanced)</a> &middot; <a href="aboutme.html">Contact me</a> &middot; <a href="index.html">Website index</a></p></li>	
 
@@ -145,7 +145,7 @@ window.onload = function () {makeAllSortable();};
 
 				<blockquote><em>[This, too, is not strictly accurate: it is possible for sides to be both solid and transparent. If a texture is applied to the side, said side is impassable. &ndash;&#8288;Ed.]</em></blockquote>
 
-			If a line is empty, then there&rsquo;s no texture on it.
+			<p>If a line is empty, then there&rsquo;s no texture on it.</p>
 
 			<p class="sectionbreak noprint"><a href="#top">Back to top</a> &middot; <a href="#toc">Table of contents</a> &middot; <a href="mapmaking101.html">Mapmaking (basic)</a> &middot; <a href="mapmaking.html">Mapmaking (advanced)</a> &middot; <a href="aboutme.html">Contact me</a> &middot; <a href="index.html">Website index</a></p></li>	
 
@@ -205,8 +205,12 @@ window.onload = function () {makeAllSortable();};
 
 			<h4 id="preferences">Preferences...</h4>
 
-			<div class="image" style="margin: -6px;"><img src="images/preferences.png" width="812" height="703" title="Weland Preferences" alt="Weland Preferences" /></div>
-				<p>There are three Preferences in this section. <strong>Graphics</strong> lets you modify Visual Mode resolutions and brightness. <strong>Key Settings</strong> allows you to modify keyboard settings.</p>
+			<div class="image nomobile" style="margin: -6px;"><img src="images/preferences.png" width="812" height="703" title="Weland Preferences" alt="Weland Preferences" /></div>
+			<div class="image mobileonly" style="margin: -6px;">
+				<p><em>(click to embiggen)</em></p>
+				<p><a href="images/preferences.png" target="_blank" rel="noopener noreferrer"><img src="images/preferences.png" width="812" height="703" title="Weland Preferences" alt="Weland Preferences" /></a></p>
+			</div>
+				<p class="margintop8">There are three Preferences in this section. <strong>Graphics</strong> lets you modify Visual Mode resolutions and brightness. <strong>Key Settings</strong> allows you to modify keyboard settings.</p>
 
 					<blockquote><em>[In Weland, you edit both of these by clicking &lsquo;<strong>Edit Preferences</strong>&rsquo; underneath <strong>Scenario</strong> in the <strong>Visual Mode</strong> section, then editing Aleph One&rsquo;s settings. For detailed information on setting up Visual Mode, see <a href="mapmaking101.html#welandsetup">my Weland setup guide</a>. &ndash;&#8288;Ed.]</em></blockquote>
 
@@ -256,22 +260,22 @@ window.onload = function () {makeAllSortable();};
 
 			<h4 id="visualmode">Visual Mode</h4>
 				<p>Switches to the 3D view. Texture placement, alignment, and height adjustments are done in this mode.</p>
-					<blockquote><em>[Currently, no visual mode plugins for Aleph One support height adjustments, although I plan to add it to VAF someday. For now, you must use &lsquo;Elevation&rsquo; to set polygon heights. &ndash;&#8288;Ed.]</em></blockquote>
+					<blockquote><em>[Currently, no visual mode plugins for Aleph One support height adjustment, though I hope to add it to VAF someday. For now, you must use &lsquo;Elevation&rsquo; to set polygon heights. &ndash;&#8288;Ed.]</em></blockquote>
 
 			<table>
 				<tr>
-					<td style="text-wrap: nowrap; width: 102px; vertical-align: middle; text-align: center;"><img src="images/floorheights.png" height="34" width="34" alt="Floor Heights" title="Floor Heights" /><img src="images/ceilingheights.png" height="34" width="34" alt="Ceiling Heights" title="Ceiling Heights" /></td>
+					<td style="text-wrap: nowrap; width: 102px; vertical-align: middle; text-align: center; line-height: 0.5rem;"><img src="images/floorheights.png" height="34" width="34" alt="Floor Heights" title="Floor Heights" /><br class="mobileonly"><img src="images/ceilingheights.png" height="34" width="34" alt="Ceiling Heights" title="Ceiling Heights" /></td>
 					<td style="vertical-align: middle; width: 698px;">
 						<h4 id="elevation">Elevation</h4>
 							<p>Shows a 2D view of ceiling and floor elevations by color-coding heights. Elevations may range from &minus;9 W.U. to &plus;9 W.U.</p>
 					</td>
 				</tr>
-				<tr>
+				<tr class="note">
 					<td>&nbsp;</td>
-					<td><blockquote><em>[Weland allows heights to range from &minus;32 WU (&minus;32,768 IU) to &plus;31.<span class="decimal">999</span> WU (&plus;32,<span class="decimal">767</span> IU); however, be aware that if any side the player can view extends more than 32 WU above or below the player&rsquo;s camera height, a hall-of-mirrors glitch will result. Additionally, game behavior will get very glitchy below &minus;31 WU (&minus;31,<span class="decimal">744</span> IU) or above &plus;31 WU (&plus;31,<span class="decimal">744</span> IU). &ndash;&#8288;Ed.]</em></blockquote></td>
+					<td><blockquote><em>[Weland allows heights of &minus;32 WU (&minus;32,768 IU) to &plus;31.999 WU (&plus;32,767 IU), but any side extending more than 32 WU above or below the camera position causes a hall-of-mirrors glitch. Also, below &minus;31 WU (&minus;31,744 IU) or above &plus;31 WU (&plus;31,744 IU), game behavior gets very glitchy (this is true, to some extent, of all three dimensions). &ndash;&#8288;Ed.]</em></blockquote></td>
 				</tr>
 				<tr>
-					<td style="text-wrap: nowrap; width: 102px; vertical-align: middle; text-align: center;"><img src="images/floortextures.png" height="34" width="34" alt="Floor Textures" title="Floor Textures" /><img src="images/ceilingtextures.png" height="34" width="34" alt="Ceiling Textures" title="Ceiling Textures" /></td>
+					<td style="text-wrap: nowrap; width: 102px; vertical-align: middle; text-align: center; line-height: 0.5rem;"><img src="images/floortextures.png" height="34" width="34" alt="Floor Textures" title="Floor Textures" /><br class="mobileonly"><img src="images/ceilingtextures.png" height="34" width="34" alt="Ceiling Textures" title="Ceiling Textures" /></td>
 					<td style="vertical-align: middle; width: 698px;">
 						<h4 id="textures">Textures</h4>
 							<p>Allows you to modify floor and ceiling textures.</p>
@@ -285,7 +289,7 @@ window.onload = function () {makeAllSortable();};
 					</td>
 				</tr>
 				<tr>
-					<td style="text-wrap: nowrap; width: 102px; vertical-align: middle; text-align: center;"><img src="images/floorlights.png" height="34" width="34" alt="Floor Lights" title="Floor Lights" /><img src="images/ceilinglights.png" height="34" width="34" alt="Ceiling Lights" title="Ceiling Lights" /><img src="images/liquidlights.png" height="34" width="34" alt="Liquid Lights" title="Liquid Lights" /></td>
+					<td style="text-wrap: nowrap; width: 102px; vertical-align: middle; text-align: center; line-height: 0.5rem;"><img src="images/floorlights.png" height="34" width="34" alt="Floor Lights" title="Floor Lights" /><br class="mobileonly"><img src="images/ceilinglights.png" height="34" width="34" alt="Ceiling Lights" title="Ceiling Lights" /><br class="mobileonly"><img src="images/liquidlights.png" height="34" width="34" alt="Liquid Lights" title="Liquid Lights" /></td>
 					<td style="vertical-align: middle; width: 698px;">
 						<h4 id="lights">Lights</h4>
 							<p>Shows ceiling, floor and liquid light intensities. Also allows these settings to be edited and new light types to be defined.</p>
@@ -299,7 +303,7 @@ window.onload = function () {makeAllSortable();};
 					</td>
 				</tr>
 				<tr>
-					<td style="text-wrap: nowrap; width: 102px; vertical-align: middle; text-align: center;"><img src="images/ambientsounds.png" height="34" width="34" alt="Ambient Sounds" title="Ambient Sounds" /><img src="images/randomsounds.png" height="34" width="34" alt="Random Sounds" title="Random Sounds" /></td>
+					<td style="text-wrap: nowrap; width: 102px; vertical-align: middle; text-align: center; line-height: 0.5rem;"><img src="images/ambientsounds.png" height="34" width="34" alt="Ambient Sounds" title="Ambient Sounds" /><br class="mobileonly"><img src="images/randomsounds.png" height="34" width="34" alt="Random Sounds" title="Random Sounds" /></td>
 					<td style="vertical-align: middle; width: 698px;">
 						<h4 id="sounds">Sounds</h4>
 							<p>Here you can create and edit new <del>liquid</del> <em>[sound &ndash;&#8288;Ed.]</em> types and assign them to polygons.</p>
@@ -316,23 +320,27 @@ window.onload = function () {makeAllSortable();};
 			<h4 id="mapmanager">Map Manager</h4>
 				<p>This palette lets you customize some Draw Mode Parameters. The options are:</p>
 
-				<table>
+			<div class="mobilescroll">
+				<table class="middle">
 					<tr>
-						<td style="text-wrap: nowrap; width: 178px; vertical-align: middle; text-align: center;"><img src="images/gridsizes.png" width="178" height="34" alt="Grid Sizes" title="Grid Sizes" /></td>
+						<td class="nowrap centred"><img class="nomobile" src="images/gridsizes.webp" width="178" height="34" alt="Grid Sizes" title="Grid Sizes" /><img class="mobileonly" src="images/gridsizes_vertical.webp" width="35" height="170" alt="Grid Sizes" title="Grid Sizes" /></td>
 						<td style="vertical-align: middle; width: 622px;">
 							<h5 id="gridsize">Grid Size</h5>
-								<p>Selects the resolution of the grid.</p>
+								<p class="marginbottom8">Selects the resolution of the grid.</p>
+
+								<blockquote class="mobileonly"><em>[Both Weland and Forge list these side-by-side; I’ve stacked them on mobile devices to conserve screen space. &ndash;&#8288;Ed.]</em>
+
 						</td>
 					</tr>
 					<tr>
-						<td style="text-wrap: nowrap; width: 178px; vertical-align: middle; text-align: center;"><img src="images/displaygrid.png" width="34" height="34" alt="Display Grid" title="Display Grid" /></td>
+						<td style="text-wrap: nowrap; vertical-align: middle; text-align: center;"><img src="images/displaygrid.png" width="34" height="34" alt="Display Grid" title="Display Grid" /></td>
 						<td style="vertical-align: middle; width: 622px;">
 							<h5 id="displaygrid">Display Grid</h5>
 								<p>Toggles the grid on or off.</p>
 						</td>
 					</tr>
 					<tr>
-						<td style="text-wrap: nowrap; width: 178px; vertical-align: middle; text-align: center;"><img src="images/constraintogrid.png" width="34" height="34" alt="Constrain to Grid" title="Constrain to Grid" /></td>
+						<td style="text-wrap: nowrap; vertical-align: middle; text-align: center;"><img src="images/constraintogrid.png" width="34" height="34" alt="Constrain to Grid" title="Constrain to Grid" /></td>
 						<td style="vertical-align: middle; width: 622px;">
 							<h5 id="constraintogrid">Constrain to Grid</h5>
 								<p>This will constrain all line vertices to the currently displayed grid. It only constrains when you create a new line, not when you move it.</p>
@@ -340,32 +348,34 @@ window.onload = function () {makeAllSortable();};
 					</tr>
 					<tr class="note">
 						<td>&nbsp;</td>
-							<td><blockquote><em>[Note that, while &lsquo;<strong>Constrain to Grid</strong>&rsquo; doesn&rsquo;t constrain lines or polygons that you move, it does constrain vertices. &ndash;&#8288;Ed.]</em></blockquote></td>
+							<td><blockquote><em>[This also constrains vertices that you move, just not lines or polygons. &ndash;&#8288;Ed.]</em></blockquote></td>
 					</tr>
 					<tr>
-						<td style="text-wrap: nowrap; width: 178px; vertical-align: middle; text-align: center;"><img src="images/customgrid.png" width="34" height="34" alt="Custom Grid" title="Custom Grid" /></td>
+						<td style="text-wrap: nowrap; vertical-align: middle; text-align: center;"><img src="images/customgrid.png" width="34" height="34" alt="Custom Grid" title="Custom Grid" /></td>
 						<td style="vertical-align: middle; width: 622px;">
 							<blockquote><blockquote><em><h5 id="customgrid">Custom Grid</h5>
 								<p>[Rotate, resize, or move the grid. See <a href="marathoncircles.html">Circles and the Custom Grid</a> for a detailed explanation. &ndash;&#8288;Ed.]</p></em></blockquote></blockquote>
 						</td>
 					</tr>
 					<tr>
-						<td style="text-wrap: nowrap; width: 178px; vertical-align: middle; text-align: center; line-height: 0px;"><img src="images/showmonsters.png" width="34" height="34" alt="Show Monsters" title="Show Monsters" /><img src="images/showitems.png" width="34" height="34" alt="Show Items" title="Show Items" /><img src="images/showscenery.png" width="34" height="34" alt="Show Scenery" title="Show Scenery" /><br /><img src="images/showplayers.png" width="34" height="34" alt="Show Players" title="Show Players" /><img src="images/showsounds.png" width="34" height="34" alt="Show Sounds" title="Show Sounds" /><img src="images/showgoals.png" width="34" height="34" alt="Show Goals" title="Show Goals" /></td>
+						<td style="text-wrap: nowrap; vertical-align: middle; text-align: center; line-height: 0px;"><img src="images/showmonsters.png" width="34" height="34" alt="Show Monsters" title="Show Monsters" /><br class="mobileonly"><img src="images/showitems.png" width="34" height="34" alt="Show Items" title="Show Items" /><br class="mobileonly"><img src="images/showscenery.png" width="34" height="34" alt="Show Scenery" title="Show Scenery" /><br /><img src="images/showplayers.png" width="34" height="34" alt="Show Players" title="Show Players" /><br class="mobileonly"><img src="images/showsounds.png" width="34" height="34" alt="Show Sounds" title="Show Sounds" /><br class="mobileonly"><img src="images/showgoals.png" width="34" height="34" alt="Show Goals" title="Show Goals" /></td>
 						<td style="vertical-align: middle; width: 622px;"><h5 id="showmonsters">Show Monsters, etc.</h5>
-							<p>These checkboxes allow you to toggle objects and annotations on or off in 2D mode.</p>
-								<blockquote><em>[Weland currently has no toggle for the display of annotations. &ndash;&#8288;Ed.]</em></blockquote>
+							<p class="marginbottom8">These checkboxes allow you to toggle objects and annotations on or off in 2D mode.</p>
+								<blockquote><em>[Weland currently has no toggle for the display of annotations. <span class="mobileonly">Also, these display in a 3x2 grid in Weland; I’ve again stacked them to conserve space on mobile devices.</span> &ndash;&#8288;Ed.]</em></blockquote>
 						</td>
 					</tr>
 					<tr>
 						<td>&nbsp;</td>
 						<td>
 							<h5 id="visualmodecrosshairs">Visual Mode Crosshairs</h5>
-								<p>The crosshairs are used as a visual aid to place textures in 3D mode (when using the spacebar). This checkbox allows you to toggle the crosshair on or off.</p>
+								<p class="marginbottom8">The crosshairs are used as a visual aid to place textures in 3D mode (when using the spacebar). This checkbox allows you to toggle the cross<span class="nodesktop">&shy;</span>hair on or off.</p>
 									<blockquote><em>[Whether the Weland toolchain has an equivalent of this setting is entirely up to the plugin used for visual mode. Pressing F8 in visual mode will toggle crosshairs if the plugin supports it. &ndash;&#8288;Ed.]</em></blockquote>
 						</td>
 					</tr>
 				</table>
-				<blockquote><em>[Apart from Visual Mode Crosshairs (which is controlled directly within visual mode itself), Weland replaces the Map Manager with a palette directly below the main menu. Hover over each icon to see what it does. &ndash;&#8288;Ed.]</em></blockquote>
+			</div>
+
+			<blockquote class="mobileleftmargin15 mobilerightmargin15"><em>[Apart from Visual Mode Crosshairs (which is controlled directly within visual mode itself), Weland replaces the Map Manager with a palette directly below the main menu. Hover over each icon to see what it does. &ndash;&#8288;Ed.]</em></blockquote>
 
 			<h4 id="viewheight">View Height Window</h4>
 				<p>These two vertical sliders control the currently visible floor to ceiling region. If a level has a lot of overlapping polygons at different heights, this feature lets you isolate the view to show only the polygons you&rsquo;re working on.</p>
@@ -391,10 +401,10 @@ window.onload = function () {makeAllSortable();};
 			<h4 id="pave">Pave Level</h4>
 				<p>Will take three generic textures from the current collection and texture all polygons in the level. One texture for the floor, one for the ceiling, and one for the walls.</p>
 					<blockquote><em>[This only applies to untextured floors, ceilings, or sides that would be visible at the time the command is run (i.e., its reverse polygon&rsquo;s floor is higher than its obverse polygon&rsquo;s, or its reverse polygon&rsquo;s ceiling is lower than its obverse polygon&rsquo;s, or it has no reverse polygon. For an explanation of the terms </em>obverse polygon<em> and </em>reverse polygon<em>, see <a href="https://github.com/aaronfreed/vaf/blob/main/README.md#lines-sides-and-surfaces" target="_blank">VAF&rsquo;s readme</a>).
-					<p>Both Forge and Weland always pave walls with the sixth texture in the set selected in <strong>Level Parameters</strong>, floors with the seventh texture in the set, and ceilings with the eighth texture. &ndash;&#8288;Ed.]</p></em></blockquote>
+					<p>Both Forge and Weland always pave walls with the sixth texture in the set selected in <strong>Level Parameters</strong>, floors with its seventh, and ceilings with its eighth. &ndash;&#8288;Ed.]</p></em></blockquote>
 
 					<blockquote><blockquote><em><h4 id="nuketextures">Nuke Textures</h4>
-						<p>Resets all textures in the level to the following:</p>
+						<p class="marginbottom8">Resets all textures in the level to:</p>
 
 						<ul>
 							<li><strong>Walls:</strong> Frame 5 (the sixth texture) of the <strong>Environment</strong> set in <strong>Level Parameters</strong></li>
@@ -402,14 +412,14 @@ window.onload = function () {makeAllSortable();};
 							<li><strong>Ceilings:</strong> Frame 7 (the eighth texture) of the <strong>Environment</strong> set in <strong>Level Parameters</strong></li>
 						</ul>
 
-						Also resets all transfer modes to &ldquo;Normal&rdquo;, removes all transparent textures, and resets lights of all walls (but not all floors or ceilings) to 0. &ndash;&#8288;Ed.</em></blockquote></blockquote>
+						<p>Also resets all transfer modes to &ldquo;Normal&rdquo;, removes all transparent textures, and resets lights of all walls (but not floors or ceilings) to 0. &ndash;&#8288;Ed.</p></em></blockquote></blockquote>
 
 			<h4 id="nukeobjects">Nuke Objects Only</h4>
 				<p>Will remove all objects from the level.</p>
 					<blockquote><em>[Weland simply calls this &lsquo;<strong>Nuke Objects</strong>&rsquo;. &ndash;&#8288;Ed.]</em></blockquote>
 
 			<h4 id="nukeandpave">Nuke & Pave Level</h4>
-				<p>This will remove all textures and objects from the map (but not liquids). If you want to import maps created in Pfhorte (a shareware Marathon level editor), you need to Nuke and Pave the map before working with it in Forge. This will eliminate most map incompatibilities.</p>
+				<p class="marginbottom8">This will remove all textures and objects from the map (but not liquids). If you want to import maps created in Pfhorte (a shareware Marathon level editor), you need to Nuke and Pave the map before working with it in Forge. This will eliminate most map incompatibilities.</p>
 					<blockquote><em>[Weland separates this command into &lsquo;<strong>Nuke Textures</strong>&rsquo; and &lsquo;<strong>Nuke Objects</strong>&rsquo;. &ndash;&#8288;Ed.]</em></blockquote>
 				</h4>
 
@@ -431,75 +441,75 @@ window.onload = function () {makeAllSortable();};
 
 	<h2 id="tools">The Tools</h2>
 		<p>These tools are available from the tools palette in Draw Mode. Keyboard shortcuts are in parentheses.</p>
-		<table>
+		<table class="middle"> 
 			<tr>
-				<td style="width: 34px; vertical-align: middle;"><img src="images/arrow.png" width="34" height="34" alt="Arrow (A)" title="Arrow (A)" /></td>
-				<td style="width: 766px; vertical-align: middle;">
+				<td style="width: 34px;"><img src="images/arrow.png" width="34" height="34" alt="Arrow (A)" title="Arrow (A)" /></td>
+				<td style="width: 766px;">
 					<h3 id="arrow">Arrow (A)</h3>
 						<p>Used to select vertices, lines, polygons and objects. Double-click on a vertex or line to make even finer adjustments.</p>
 				</td>
 			</tr>
 			<tr>
-				<td style="width: 34px; vertical-align: middle;"><img src="images/line.png" width="34" height="34" alt="Line (L)" title="Line (L)" /></td>
-				<td style="width: 766px; vertical-align: middle;">
+				<td style="width: 34px;"><img src="images/line.png" width="34" height="34" alt="Line (L)" title="Line (L)" /></td>
+				<td style="width: 766px;">
 					<h3 id="line">Line (L)</h3>
 						<p>Used to draw polygon outlines.</p>
 				</td>
 			</tr>
 			<tr>
-				<td style="width: 34px; vertical-align: middle;"><img src="images/fill.png" width="34" height="34" alt="Fill Tool (F)" title="Fill Tool (F)" /></td>
-				<td style="width: 766px; vertical-align: middle;">
+				<td style="width: 34px;"><img src="images/fill.png" width="34" height="34" alt="Fill Tool (F)" title="Fill Tool (F)" /></td>
+				<td style="width: 766px;">
 					<h3 id="filltool">Fill Tool (F)</h3>
 						<p>Fills the polygon created with the line tool. This assigns the polygon default floor and ceiling elevations and turns it into a valid 3D space.</p>
 				</td>
 			</tr>
 			<tr class="note">
 				<td>&nbsp;</td>
-				<td><blockquote style="margin: 0px 30px;"><em>[This is not strictly true &ndash; Forge and Weland both attempt to read floor and ceiling elevations, as well as texture and light information, from nearby polygons. If no polygons share a line, both programs will give the new polygon default heights and lighting; it will also be untextured if no nearby polygons are textured. &ndash;&#8288;Ed.]</em></blockquote></td>
+				<td><blockquote><em>[This is not strictly true: Forge and Weland both attempt to copy elevations, textures, and lights from its neighbors. If no polygons share a line, both programs will give it default heights and lighting; it will also be untextured if none of its neighbors are textured. &ndash;&#8288;Ed.]</em></blockquote></td>
 			</tr>
 			<tr>
-				<td style="width: 36px; vertical-align: middle;"><img src="images/polygon.png" width="36" height="32" alt="Polygon Tool (P)" title="Polygon Tool (P)" /></td>
-				<td style="width: 764px; vertical-align: middle;">
+				<td style="width: 36px;"><img src="images/polygon.png" width="36" height="32" alt="Polygon Tool (P)" title="Polygon Tool (P)" /></td>
+				<td style="width: 764px;">
 					<h3 id="polygontool">Polygon (P)</h3>
 						<p>Used to create generic polygon outlines with a fixed number of sides. Double-click on this tool to set the polygon type. Note: the vertices generated by this tool aren&rsquo;t linked to any outside of this polygon so they have to be manually connected to other polygons.</p>
 				</td>
 			</tr>
 			<tr class="note">
 				<td>&nbsp;</td>
-				<td><blockquote style="margin: 0px 30px;"><em>[This tool does not exist in Weland. If you need to make a regular polygon with a specific number of vertices, I wrote <a href="marathoncircles.html">a guide to using the custom grid to do precisely that</a>. &ndash;&#8288;Ed.]</em></blockquote></td>
+				<td><blockquote><em>[This tool does not exist in Weland, but I wrote <a href="marathoncircles.html">a guide to using the custom grid to make regular polygons with specific vertex counts</a>. &ndash;&#8288;Ed.]</em></blockquote></td>
 			</tr>
 			<tr>
-				<td style="width: 34px; vertical-align: middle;"><img src="images/move.png" width="34" height="34" alt="Move Tool (D)" title="Move Tool (D)" /></td>
-				<td style="width: 766px; vertical-align: middle;">
+				<td style="width: 34px;"><img src="images/move.png" width="34" height="34" alt="Move Tool (D)" title="Move Tool (D)" /></td>
+				<td style="width: 766px;">
 					<h3 id="move">Hand Tool (D)</h3>
 						<p>Drags the visible region of the level. Hold down the spacebar in any top-down view mode to change the current tool into the hand tool.</p>
 				</td>
 			</tr>
-			<tr>
+			<tr class="note">
 				<td>&nbsp;</td>
 				<td><blockquote><em>[Weland renames this to the Drag Tool, but it functions in exactly the same way. &ndash;&#8288;Ed.]</em></blockquote></td>
 			</tr>
-			<tr>
-				<td style="width: 34px; vertical-align: middle;"><img src="images/zoom.png" width="34" height="34" alt="Zoom Tool (Z)" title="Zoom Tool (Z)" /></td>
-				<td style="width: 766px; vertical-align: middle;">
+			<tr class="note">
+				<td style="width: 34px;"><img src="images/zoom.png" width="34" height="34" alt="Zoom Tool (Z)" title="Zoom Tool (Z)" /></td>
+				<td style="width: 766px;">
 					<h3 id="zoom">Zoom Tool (Z)</h3>
 						<p>Zooms the map in large increments. Hold down the option key to zoom back out. Command + and command - also zoom the map in and out but in much smaller increments.</p>
 				</td>
 			</tr>
 			<tr class="note">
 				<td>&nbsp;</td>
-				<td><blockquote style="margin: 0px 30px;"><em>[In Weland, these zoom by the same increment. Additionally, as is commonly the case, replace &lsquo;Command&rsquo; with &lsquo;Control&rsquo; on Windows and Linux. &ndash;&#8288;Ed.]</em></blockquote></td>
+				<td><blockquote style="margin: 0px 30px;"><em>[In Weland, these zoom by the same increment. Also, as usual, replace &lsquo;Command&rsquo; with &lsquo;Ctrl&rsquo; on Windows/<wbr>Linux. &ndash;&#8288;Ed.]</em></blockquote></td>
 			</tr>
 			<tr>
-				<td style="width: 34px; vertical-align: middle;"><img src="images/text.png" width="34" height="34" alt="Text Tool (T)" title="Text Tool (T)" /></td>
-				<td style="width: 766px; vertical-align: middle;">
+				<td style="width: 34px;"><img src="images/text.png" width="34" height="34" alt="Text Tool (T)" title="Text Tool (T)" /></td>
+				<td style="width: 766px;">
 					<h3 id="texttool">Text Tool (T)</h3>
 						<p>Places text notes <em>[also called annotations &ndash;&#8288;Ed.]</em> inside the current polygon. This text will be visible from within the game when the user views the map. It&rsquo;s used to name rooms or regions of a level. To modify existing annotations, double-click on them with the arrow.</p>
 				</td>				
 			</tr>
 			<tr>
-				<td style="width: 34px; vertical-align: middle;"><img src="images/object.png" width="34" height="34" alt="Object Tool (O)" title="Object Tool (O)" /></td>
-				<td style="width: 766px; vertical-align: middle;">
+				<td style="width: 34px;"><img src="images/object.png" width="34" height="34" alt="Object Tool (O)" title="Object Tool (O)" /></td>
+				<td style="width: 766px;">
 					<h3 id="objecttool">Object Tool (O)</h3>
 						<p>Places objects on the map. Objects include items, player locations, monsters, fixed sound sources, scenery, and level goals.</p>
 				</td>				
@@ -517,16 +527,16 @@ window.onload = function () {makeAllSortable();};
 				<li>contains the SMG, or</li>
 				<li>contains SMG ammo.</li>
 			</ul>
-				<blockquote><em>[Weland does not specify whether a map is compatible with </em>Marathon 2<em> or </em>Marathon Infinity<em>, largely because there&rsquo;s no guarantee that maps made with Weland will be compatible with either of them! &ndash;&#8288;Ed.]</em></blockquote>
+				<blockquote class="margintop8"><em>[Weland does not specify whether a map is compatible with </em>Marathon 2<em> or </em>Marathon Infinity<em>, largely because it isn’t guaranteed to produce maps that are compatible with either one! &ndash;&#8288;Ed.]</em></blockquote>
 
 			<h3 id="parametersoptions">Options</h3>
 				<h4 id="environment">Environment</h4>
 					<p>This selects the texture set for the level. The available sets are: Water, Lava, Sewage, Jjaro and Pfhor. You can change texture collections at anytime during your map making process by changing the environment.</p>
-						<blockquote><em>[Note, however, that in Weland, this does not change the existing texture assignments &ndash; in fact, in Weland, the only thing it meaningfully affects is which texture collection and scenery set are </em>guaranteed<em> to load, and which textures will be assigned by &lsquo;Pave Level&rsquo;. In Forge, changing a map&rsquo;s environment is effectively the equivalent of nuking all textures that are not from a landscape collection. &ndash;&#8288;Ed.]</em></blockquote>
+						<blockquote><em>[Note, however, that in Weland, this does not change the existing texture assignments &ndash; in fact, in Weland, the only thing it meaningfully affects is which texture collection and scenery set are </em>guaranteed<em> to load, and which textures will be assigned by &lsquo;Pave Level&rsquo;. In Forge, changing a map&rsquo;s environment is effectively the equivalent of nuking all textures that aren’t from a landscape collection. &ndash;&#8288;Ed.]</em></blockquote>
 
 				<h4 id="landscape">Landscape</h4>
 					<p>Sets the background image (sky) for the entire level.</p>
-						<blockquote><em>[Again, changing these will not change the existing texture assignments in Weland. In Forge, this would automatically change all landscapes to the new landscape collection; moreover, it wouldn&rsquo;t renumber them, so anything textured with the second landscape in its collection would </em>stay<em> the second landscape in its new collection. This could pose problems if landscape collections had varying numbers of textures, since </em>Marathon Infinity<em> was not nearly as forgiving of missing graphics as Aleph One is. &ndash;&#8288;Ed.]</em></blockquote>
+						<blockquote><em>[Again, changing these won’t change the existing texture assignments in Weland. In Forge, this would automatically change all landscapes to the new landscape collection; moreover, it wouldn&rsquo;t renumber them, so anything textured with the second landscape in its collection would </em>stay<em> the second landscape in its new collection. This could pose problems if landscape collections had varying numbers of textures, since </em>Marathon Infinity<em> was not nearly as forgiving of missing graphics as Aleph One is. &ndash;&#8288;Ed.]</em></blockquote>
 
 				<h4 id="gametype">Game Type</h4>
 					<p>This sets the gameplay options for the map.</p>
@@ -552,7 +562,7 @@ window.onload = function () {makeAllSortable();};
 				<h4 id="missiontype">Mission Type</h4>
 					<h5 id="extermination">Extermination</h5>
 						<p>The player must kill everything.</p>
-							<blockquote><em>[Nope. Players must only kill monsters that are marked as &lsquo;Alien&rsquo; in the physics, regardless of whether they&rsquo;re hostile to players, and players are allowed to leave as many as eight of them alive unless &lsquo;Rebellion&rsquo; (</em>not<em> &lsquo;Rebellion (M1)&rsquo;) is set under <strong>Environment Types</strong>. Exception: Monsters set as <strong>must_be_exterminated</strong> in MML must, in fact, be exterminated. Also, monsters that teleport out are counted as killed for the purposes of Extermination missions. &ndash;&#8288;Ed.]</em></blockquote>
+							<blockquote><em>[Nope. Players must only kill monsters marked as &lsquo;Alien&rsquo; in the physics, regardless of whether they&rsquo;re hostile to players, and players may leave as many as eight of them alive unless &lsquo;Rebellion&rsquo; (</em>not<em> &lsquo;Rebellion (M1)&rsquo;) is set in <strong>En<span class="nodesktop">&shy;</span>vi<span class="nodesktop">&shy;</span>ron<span class="nodesktop">&shy;</span>ment Types</strong>. Exception: Mon<span class="nodesktop">&shy;</span>sters set as <strong>must_be_exterminated</strong> in MML must, in fact, be exterminated. Also, monsters that teleport out are counted as killed for the purposes of Ex<span class="nodesktop">&shy;</span>ter<span class="nodesktop">&shy;</span>mi<span class="nodesktop">&shy;</span>na<span class="nodesktop">&shy;</span>tion missions. &ndash;&#8288;Ed.]</em></blockquote>
 
 					<h5 id="exploration">Exploration</h5>
 						<p>The player must explore all polygons labeled as &lsquo;Must Be Explored&rsquo;.</p>
@@ -560,7 +570,7 @@ window.onload = function () {makeAllSortable();};
 
 					<h5 id="retrieval">Retrieval</h5>
 						<p>The player must find items, ie. all the Uplink Chips and S&rsquo;pht keys placed on the Map.</p>
-							<blockquote><em>[This depends more specifically on what is classified in the &lsquo;Generic Items&rsquo; category (category 3) in MML. If other items are also added to this category, then the player must also collect all of them. &ndash;&#8288;Ed.]</em></blockquote>
+							<blockquote><em>[This specifically depends on what’s classified in the &lsquo;Generic Items&rsquo; category (category 3) in MML. If this category contains other item types, players must also collect all of them. &ndash;&#8288;Ed.]</em></blockquote>
 
 					<h5 id="repair">Repair</h5>
 						<p>The player must reset all switches flagged as repairable.</p>

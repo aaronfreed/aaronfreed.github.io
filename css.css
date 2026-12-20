@@ -1585,7 +1585,7 @@ th {
 	.portfolio :is(ol.midpara, ul.midpara) {
 		margin: 8px 0px 8px 30px;
 	}
-	.mobileprintonly
+	.mobileprintonly, .nodesktop
 	{
 		visibility: collapse !important;
 		display: none !important;

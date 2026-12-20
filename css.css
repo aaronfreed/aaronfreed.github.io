@@ -1549,7 +1549,7 @@ th {
 	}
 	.hyphenatemobile, .hyphenatemobile td, .hyphenatemobile th {
 		hyphens: auto;
-		hyphenate-limit-chars: 5 2 2;
+		hyphenate-limit-chars: 4 2 2;
 	}
 	.nonmobile2col {
 		columns: 1;
@@ -5025,7 +5025,7 @@ table > :is(
 	tfoot.hyphenate > :is(td, th)
 ) {
 	hyphens: auto;
-	hyphenate-limit-chars: 5 2 2;
+	hyphenate-limit-chars: 4 2 2;
 }
 .music :where(td, th) {
 	vertical-align: top;

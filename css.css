@@ -1769,12 +1769,14 @@ th {
 		padding-right: 12px;
 	}
 	table:not(.notoppad) 
+	tr:not(.notoppad, .noverticalpad, .nopad)
 	:is(td, th):not(.notoppad, .noverticalpad, .nopad)
 	{
 		padding-top: 4px;
 	}
 
 	table:not(.nobottompad) 
+	tr:not(.nobottompad, .noverticalpad, .nopad)
 	:is(td, th):not(.nobottompad, .noverticalpad, .nopad)
 	{
 		padding-bottom: 4px;

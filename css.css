@@ -1950,14 +1950,20 @@ th {
 	spoiler.chronicles::before {
 		content: "(Chronicles spoiler:";
 		font-variant-caps: petite-caps;
+		font-feature-settings: "pcap" 1;
+		font-synthesis-small-caps: none;
 	}
 	spoiler.rubicon::before {
 		content: "(Rubicon spoiler:";
 		font-variant-caps: petite-caps;
+		font-feature-settings: "pcap" 1;
+		font-synthesis-small-caps: none;
 	}
 	spoiler.doctorwho::before {
 		content: "(Doctor Who spoiler:"; 
 		font-variant-caps: petite-caps;
+		font-feature-settings: "pcap" 1;
+		font-synthesis-small-caps: none;
 	}
 	spoiler::after {
 		content: ")"
@@ -3665,6 +3671,8 @@ ol.dso-lps {
 }
 .dso-lps li::marker {
 	font-variant-caps: petite-caps;
+	font-feature-settings: "pcap" 1;
+	font-synthesis-small-caps: none;
 }
 
 @counter-style comp2023-2024 {
@@ -4967,12 +4975,17 @@ ol.arabic {
 
 .smallcaps {
 	font-variant-caps: small-caps;
+	font-feature-settings: "smcp" 1;
+	font-synthesis-small-caps: none;
 }
 .petitecaps, td.petitecaps, th.petitecaps, li.petitecaps {
 	font-variant-caps: petite-caps;
+	font-feature-settings: "pcap" 1;
+	font-synthesis-small-caps: none;
 }
 .normalcaps {
 	font-variant-caps: normal;
+	font-feature-settings: initial;
 }
 .allcaps {
 	text-transform: uppercase;
@@ -5336,6 +5349,8 @@ thead tr.freshprince th {
 .discography thead th {
 	font-weight: var(--weight4);
 	font-variant-caps: petite-caps;
+	font-feature-settings: "pcap" 1;
+	font-synthesis-small-caps: none;
 	color: var(--toc-counter);
 	text-decoration-thickness: 2.5px;
 }
@@ -6018,11 +6033,15 @@ p.interpolation.songwriter, p.interpolation-songwriters {
 :is(span.composer, em.composer) {
 	font-weight: var(--weight2);
 	font-variant-caps: petite-caps;
+	font-feature-settings: "pcap" 1;
+	font-synthesis-small-caps: none;
 	color: var(--toc-counter);
 }
 .artist {
 	font-weight: var(--weight3);
 	font-variant-caps: petite-caps;
+	font-feature-settings: "pcap" 1;
+	font-synthesis-small-caps: none;
 	color: var(--toc-counter);
 }
 .selectedworks .interpolation .artist {
@@ -6032,6 +6051,8 @@ p.interpolation.songwriter, p.interpolation-songwriters {
 	font-weight: var(--weight4);
 	color: var(--toc-counter);
 	font-variant-caps: petite-caps;
+	font-feature-settings: "pcap" 1;
+	font-synthesis-small-caps: none;
 }
 .songcredit, .episodecredit, .movementcredit {
 	font-weight: var(--weight0);
@@ -6048,19 +6069,26 @@ p.interpolation.songwriter, p.interpolation-songwriters {
 	font-weight: var(--weight4);
 	color: var(--heading-color);
 	font-variant-caps: petite-caps;
+	font-feature-settings: "pcap" 1;
+	font-synthesis-small-caps: none;
 }
 
 .composercredit {
 	font-weight: var(--weight4);
 	font-variant-caps: petite-caps;
+	font-feature-settings: "pcap" 1;
+	font-synthesis-small-caps: none;
 	color: var(--toc-counter);
 }
 .subheading {
 	font-variant-caps: petite-caps;
+	font-feature-settings: "pcap" 1;
+	font-synthesis-small-caps: none;
 	color: var(--toc-counter);
 }
 .subheading.normalcaps {
 	font-variant-caps: normal;
+	font-feature-settings: initial;
 }
 .selectedworks :is(.compositions2023-2024 .song, .song, .movement) {
 	font-weight: var(--weight0);

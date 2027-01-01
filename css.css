@@ -1021,10 +1021,10 @@ th {
 	.mobilerightmargin10 {
 		margin-right: 10px;
 	}
-	.mobileleftmargin15 {
+	.mobileleftmargin15, .portfolio blockquote.mobileleftmargin15.wide, .portfolio blockquote.mobileleftmargin15 {
 		margin-left: 15px;
 	}
-	.mobilerightmargin15 {
+	.mobilerightmargin15, .portfolio blockquote.mobilerightmargin15 {
 		margin-right: 15px;
 	}
 	.mobileleftmargin20 {
@@ -3785,6 +3785,7 @@ body {
 	text-align: justify;
 	margin: auto;
 	hyphens: auto;
+	hyphenate-limit-chars: 4 2 2;
 	font-weight: var(--weight2);
 	font-stretch: 100%;
 	background-color: var(--background);
@@ -4150,8 +4151,23 @@ li:not(.marginright2, .marginright3, .marginright4, .marginright6, .marginright8
 .soundtracks div {
 	margin: 4px 0px;
 }
-.portfolio blockquote {
-	margin: 12px 30px 6px;
+.portfolio blockquote:not(.notopmargin, .margintop2, .margintop3, .margintop4, .margintop6, .margintop8, .margintop10, .margintop12, .margintop15, .margintop16, .margintop18, .margintop20, .margintop30, .margintop40, .margintop50, .margintop60, .printtopmargin15, .printtopmargin20, .mobiletopmargin15) {
+	margin-top: 12px;
+}
+.portfolio blockquote:not(.norightmargin, .marginright2, .marginright3, .marginright4, .marginright6, .marginright8, .marginright10, .marginright12, .marginright15, .marginright16, .marginright18, .marginright20, .marginright30, .marginright40, .marginright50, .marginright60, .marginright90, .printrightmargin15, .printrightmargin20, .mobilerightmargin15) {
+	margin-right: 30px;
+}
+.portfolio blockquote:not(.nobottommargin, .marginbottom2, .marginbottom3, .marginbottom4, .marginbottom6, .marginbottom8, .marginbottom10, .marginbottom12, .marginbottom15, .marginbottom16, .marginbottom18, .marginbottom20, .marginbottom30, .marginbottom40, .marginbottom50, .marginbottom60, .printbottommargin20, .printbottommargin20, .mobilebottommargin15) {
+	margin-bottom: 6px;
+}
+.portfolio blockquote:not(.noleftmargin, .marginleft2, .marginleft3, .marginleft4, .marginleft6, .marginleft8, .marginleft10, .marginleft12, .marginleft15, .marginleft16, .marginleft18, .marginleft20, .marginleft30, .marginleft40, .marginleft50, .marginleft60, .marginleft90, .speaker, .printleftmargin15, .printleftmargin20, .mobileleftmargin15) {
+	margin-left: 30px;
+}
+.portfolio blockquote.wide {
+	margin-right: 0px;
+}
+.portfolio blockquote.norightmargin {
+	margin-right: 0px;
 }
 .hathortimeline blockquote {
 	color: var(--toc-counter);
@@ -5041,6 +5057,9 @@ table > :is(
 ) {
 	hyphens: auto;
 	hyphenate-limit-chars: 4 2 2;
+}
+.forcehyphenate {
+	hyphens: auto !important;
 }
 .music :where(td, th) {
 	vertical-align: top;

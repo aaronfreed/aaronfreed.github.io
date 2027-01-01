@@ -15,6 +15,7 @@
          url('fonts/FiraGO-Thin.woff2') format('woff2');
     font-weight: 50;
     font-style: normal;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -23,6 +24,7 @@
          url('fonts/FiraGO-ThinItalic.woff2') format('woff2');
     font-weight: 50;
     font-style: italic;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -31,6 +33,7 @@
          url('fonts/FiraGO-UltraLight.woff2') format('woff2');
     font-weight: 100;
     font-style: normal;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -39,6 +42,7 @@
          url('fonts/FiraGO-UltraLightItalic.woff2') format('woff2');
     font-weight: 100;
     font-style: italic;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -47,6 +51,7 @@
          url('fonts/FiraGO-ExtraLight.woff2') format('woff2');
     font-weight: 200;
     font-style: normal;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -55,6 +60,7 @@
          url('fonts/FiraGO-ExtraLightItalic.woff2') format('woff2');
     font-weight: 200;
     font-style: italic;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -63,6 +69,7 @@
          url('fonts/FiraGO-Light.woff2') format('woff2');
     font-weight: 300;
     font-style: normal;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -71,6 +78,7 @@
          url('fonts/FiraGO-LightItalic.woff2') format('woff2');
     font-weight: 300;
     font-style: italic;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -79,6 +87,7 @@
          url('fonts/FiraGO-Regular.woff2') format('woff2');
     font-weight: 400;
     font-style: normal;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -87,6 +96,7 @@
          url('fonts/FiraGO-Italic.woff2') format('woff2');
     font-weight: 400;
     font-style: italic;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -95,6 +105,7 @@
          url('fonts/FiraGO-Medium.woff2') format('woff2');
     font-weight: 500;
     font-style: normal;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -103,6 +114,7 @@
          url('fonts/FiraGO-MediumItalic.woff2') format('woff2');
     font-weight: 500;
     font-style: italic;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -111,6 +123,7 @@
          url('fonts/FiraGO-SemiBold.woff2') format('woff2');
     font-weight: 600;
     font-style: normal;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -119,6 +132,7 @@
          url('fonts/FiraGO-SemiBoldItalic.woff2') format('woff2');
     font-weight: 600;
     font-style: italic;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -127,6 +141,7 @@
          url('fonts/FiraGO-Bold.woff2') format('woff2');
     font-weight: 700;
     font-style: normal;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -135,6 +150,7 @@
          url('fonts/FiraGO-BoldItalic.woff2') format('woff2');
     font-weight: 700;
     font-style: italic;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -143,6 +159,7 @@
          url('fonts/FiraGO-ExtraBold.woff2') format('woff2');
     font-weight: 800;
     font-style: normal;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -151,6 +168,7 @@
          url('fonts/FiraGO-ExtraBoldItalic.woff2') format('woff2');
     font-weight: 800;
     font-style: italic;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -159,6 +177,7 @@
          url('fonts/FiraGO-Heavy.woff2') format('woff2');
     font-weight: 900;
     font-style: normal;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -167,6 +186,7 @@
          url('fonts/FiraGO-HeavyItalic.woff2') format('woff2');
     font-weight: 900;
     font-style: italic;
+	font-synthesis-small-caps: none;
 }
 
 
@@ -179,6 +199,7 @@
          url('ttf/FiraMono-Regular.ttf') format('truetype');
     font-weight: 400;
     font-style: normal;
+	font-synthesis-small-caps: none;
 }
 
 @font-face{
@@ -190,6 +211,7 @@
          url('ttf/FiraMono-Bold.ttf') format('truetype');
     font-weight: 600;
     font-style: normal;
+	font-synthesis-small-caps: none;
 }
 
 @font-face {
@@ -206,6 +228,7 @@
 	font-style: normal;
 	font-weight: 300;
 	src: url('fonts/fira-code-v22-latin-300.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
   
 @font-face {
@@ -214,6 +237,7 @@
 	font-style: normal;
 	font-weight: 400;
 	src: url('fonts/fira-code-v22-latin-regular.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
   
 @font-face {
@@ -222,6 +246,7 @@
 	font-style: normal;
 	font-weight: 500;
 	src: url('fonts/fira-code-v22-latin-500.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
   
 @font-face {
@@ -230,6 +255,7 @@
 	font-style: normal;
 	font-weight: 600;
 	src: url('fonts/fira-code-v22-latin-600.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
   
 @font-face {
@@ -238,6 +264,7 @@
 	font-style: normal;
 	font-weight: 700;
 	src: url('fonts/fira-code-v22-latin-700.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
 
 @font-face {
@@ -252,6 +279,7 @@
 	font-style: normal;
 	font-weight: 100;
 	src: url('fonts/AtkinsonHyperlegibleNext-ExtraLight.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
 
 @font-face {
@@ -259,6 +287,7 @@
 	font-style: italic;
 	font-weight: 100;
 	src: url('fonts/AtkinsonHyperlegibleNext-ExtraLightItalic.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
 
 @font-face {
@@ -266,6 +295,7 @@
 	font-style: normal;
 	font-weight: 200;
 	src: url('fonts/AtkinsonHyperlegibleNext-Light.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
 
 @font-face {
@@ -273,6 +303,7 @@
 	font-style: italic;
 	font-weight: 200;
 	src: url('fonts/AtkinsonHyperlegibleNext-LightItalic.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
 
 @font-face {
@@ -280,6 +311,7 @@
 	font-style: normal;
 	font-weight: 300;
 	src: url('fonts/AtkinsonHyperlegibleNext-Regular.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
 
 @font-face {
@@ -287,6 +319,7 @@
 	font-style: italic;
 	font-weight: 300;
 	src: url('fonts/AtkinsonHyperlegibleNext-Italic.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
 
 @font-face {
@@ -294,6 +327,7 @@
 	font-style: normal;
 	font-weight: 400;
 	src: url('fonts/AtkinsonHyperlegibleNext-Medium.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
 
 @font-face {
@@ -301,6 +335,7 @@
 	font-style: italic;
 	font-weight: 400;
 	src: url('fonts/AtkinsonHyperlegibleNext-MediumItalic.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
 
 @font-face {
@@ -308,6 +343,7 @@
 	font-style: normal;
 	font-weight: 500;
 	src: url('fonts/AtkinsonHyperlegibleNext-SemiBold.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
 
 @font-face {
@@ -315,6 +351,7 @@
 	font-style: italic;
 	font-weight: 500;
 	src: url('fonts/AtkinsonHyperlegibleNext-SemiBoldItalic.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
 
 @font-face {
@@ -322,6 +359,7 @@
 	font-style: normal;
 	font-weight: 600;
 	src: url('fonts/AtkinsonHyperlegibleNext-Bold.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
 
 @font-face {
@@ -329,6 +367,7 @@
 	font-style: italic;
 	font-weight: 600;
 	src: url('fonts/AtkinsonHyperlegibleNext-BoldItalic.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
 
 @font-face {
@@ -336,6 +375,7 @@
 	font-style: normal;
 	font-weight: 700;
 	src: url('fonts/AtkinsonHyperlegibleNext-ExtraBold.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
 
 @font-face {
@@ -343,6 +383,7 @@
 	font-style: italic;
 	font-weight: 700;
 	src: url('fonts/AtkinsonHyperlegibleNext-ExtraBoldItalic.woff2') format('woff2');
+	font-synthesis-small-caps: none;
 }
 
 :root {
@@ -1909,20 +1950,14 @@ th {
 	spoiler.chronicles::before {
 		content: "(Chronicles spoiler:";
 		font-variant-caps: petite-caps;
-		font-feature-settings: "smcp" 1;
-		font-synthesis-small-caps: none;
 	}
 	spoiler.rubicon::before {
 		content: "(Rubicon spoiler:";
 		font-variant-caps: petite-caps;
-		font-feature-settings: "smcp" 1;
-		font-synthesis-small-caps: none;
 	}
 	spoiler.doctorwho::before {
 		content: "(Doctor Who spoiler:"; 
 		font-variant-caps: petite-caps;
-		font-feature-settings: "smcp" 1;
-		font-synthesis-small-caps: none;
 	}
 	spoiler::after {
 		content: ")"
@@ -3630,8 +3665,6 @@ ol.dso-lps {
 }
 .dso-lps li::marker {
 	font-variant-caps: petite-caps;
-	font-feature-settings: "smcp" 1;
-	font-synthesis-small-caps: none;
 }
 
 @counter-style comp2023-2024 {
@@ -4934,13 +4967,9 @@ ol.arabic {
 
 .smallcaps {
 	font-variant-caps: small-caps;
-	font-feature-settings: "smcp" 1;
-	font-synthesis-small-caps: none;
 }
 .petitecaps, td.petitecaps, th.petitecaps, li.petitecaps {
 	font-variant-caps: petite-caps;
-	font-feature-settings: "smcp" 1;
-	font-synthesis-small-caps: none;
 }
 .normalcaps {
 	font-variant-caps: normal;
@@ -5309,8 +5338,6 @@ thead tr.freshprince th {
 	font-variant-caps: petite-caps;
 	color: var(--toc-counter);
 	text-decoration-thickness: 2.5px;
-	font-feature-settings: "smcp" 1;
-	font-synthesis-small-caps: none;
 }
 .discography thead th:first-child {
 	border-top-left-radius: 11px;
@@ -5992,15 +6019,11 @@ p.interpolation.songwriter, p.interpolation-songwriters {
 	font-weight: var(--weight2);
 	font-variant-caps: petite-caps;
 	color: var(--toc-counter);
-	font-feature-settings: "smcp" 1;
-	font-synthesis-small-caps: none;
 }
 .artist {
 	font-weight: var(--weight3);
 	font-variant-caps: petite-caps;
 	color: var(--toc-counter);
-	font-feature-settings: "smcp" 1;
-	font-synthesis-small-caps: none;
 }
 .selectedworks .interpolation .artist {
 	font-weight: var(--weight4);
@@ -6009,8 +6032,6 @@ p.interpolation.songwriter, p.interpolation-songwriters {
 	font-weight: var(--weight4);
 	color: var(--toc-counter);
 	font-variant-caps: petite-caps;
-	font-feature-settings: "smcp" 1;
-	font-synthesis-small-caps: none;
 }
 .songcredit, .episodecredit, .movementcredit {
 	font-weight: var(--weight0);
@@ -6027,22 +6048,16 @@ p.interpolation.songwriter, p.interpolation-songwriters {
 	font-weight: var(--weight4);
 	color: var(--heading-color);
 	font-variant-caps: petite-caps;
-	font-feature-settings: "smcp" 1;
-	font-synthesis-small-caps: none;
 }
 
 .composercredit {
 	font-weight: var(--weight4);
 	font-variant-caps: petite-caps;
 	color: var(--toc-counter);
-	font-feature-settings: "smcp" 1;
-	font-synthesis-small-caps: none;
 }
 .subheading {
 	font-variant-caps: petite-caps;
 	color: var(--toc-counter);
-	font-feature-settings: "smcp" 1;
-	font-synthesis-small-caps: none;
 }
 .subheading.normalcaps {
 	font-variant-caps: normal;

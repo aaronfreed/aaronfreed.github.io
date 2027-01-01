@@ -1950,19 +1950,19 @@ th {
 	spoiler.chronicles::before {
 		content: "(Chronicles spoiler:";
 		font-variant-caps: petite-caps;
-		font-feature-settings: "pcap" 1;
+		font-feature-settings: "smcp" 1;
 		font-synthesis-small-caps: none;
 	}
 	spoiler.rubicon::before {
 		content: "(Rubicon spoiler:";
 		font-variant-caps: petite-caps;
-		font-feature-settings: "pcap" 1;
+		font-feature-settings: "smcp" 1;
 		font-synthesis-small-caps: none;
 	}
 	spoiler.doctorwho::before {
 		content: "(Doctor Who spoiler:"; 
 		font-variant-caps: petite-caps;
-		font-feature-settings: "pcap" 1;
+		font-feature-settings: "smcp" 1;
 		font-synthesis-small-caps: none;
 	}
 	spoiler::after {
@@ -3671,7 +3671,7 @@ ol.dso-lps {
 }
 .dso-lps li::marker {
 	font-variant-caps: petite-caps;
-	font-feature-settings: "pcap" 1;
+	font-feature-settings: "smcp" 1;
 	font-synthesis-small-caps: none;
 }
 
@@ -4980,7 +4980,7 @@ ol.arabic {
 }
 .petitecaps, td.petitecaps, th.petitecaps, li.petitecaps {
 	font-variant-caps: petite-caps;
-	font-feature-settings: "pcap" 1;
+	font-feature-settings: "smcp" 1;
 	font-synthesis-small-caps: none;
 }
 .normalcaps {
@@ -5349,7 +5349,7 @@ thead tr.freshprince th {
 .discography thead th {
 	font-weight: var(--weight4);
 	font-variant-caps: petite-caps;
-	font-feature-settings: "pcap" 1;
+	font-feature-settings: "smcp" 1;
 	font-synthesis-small-caps: none;
 	color: var(--toc-counter);
 	text-decoration-thickness: 2.5px;
@@ -6033,14 +6033,14 @@ p.interpolation.songwriter, p.interpolation-songwriters {
 :is(span.composer, em.composer) {
 	font-weight: var(--weight2);
 	font-variant-caps: petite-caps;
-	font-feature-settings: "pcap" 1;
+	font-feature-settings: "smcp" 1;
 	font-synthesis-small-caps: none;
 	color: var(--toc-counter);
 }
 .artist {
 	font-weight: var(--weight3);
 	font-variant-caps: petite-caps;
-	font-feature-settings: "pcap" 1;
+	font-feature-settings: "smcp" 1;
 	font-synthesis-small-caps: none;
 	color: var(--toc-counter);
 }
@@ -6051,7 +6051,7 @@ p.interpolation.songwriter, p.interpolation-songwriters {
 	font-weight: var(--weight4);
 	color: var(--toc-counter);
 	font-variant-caps: petite-caps;
-	font-feature-settings: "pcap" 1;
+	font-feature-settings: "smcp" 1;
 	font-synthesis-small-caps: none;
 }
 .songcredit, .episodecredit, .movementcredit {
@@ -6069,20 +6069,20 @@ p.interpolation.songwriter, p.interpolation-songwriters {
 	font-weight: var(--weight4);
 	color: var(--heading-color);
 	font-variant-caps: petite-caps;
-	font-feature-settings: "pcap" 1;
+	font-feature-settings: "smcp" 1;
 	font-synthesis-small-caps: none;
 }
 
 .composercredit {
 	font-weight: var(--weight4);
 	font-variant-caps: petite-caps;
-	font-feature-settings: "pcap" 1;
+	font-feature-settings: "smcp" 1;
 	font-synthesis-small-caps: none;
 	color: var(--toc-counter);
 }
 .subheading {
 	font-variant-caps: petite-caps;
-	font-feature-settings: "pcap" 1;
+	font-feature-settings: "smcp" 1;
 	font-synthesis-small-caps: none;
 	color: var(--toc-counter);
 }

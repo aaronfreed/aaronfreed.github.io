@@ -8,7 +8,7 @@
 		<script src="preferences.js" async></script>
 		<!-- <script>
 /*function sortTable(table, col, reverse) {
-	var tb = table.tBodies[0], // use `<tbody>` to ignore `<thead class="centred">` and `<tfoot>` rows
+	var tb = table.tBodies[0], // use `<tbody>` to ignore `<thead>` and `<tfoot>` rows
 		tr = Array.prototype.slice.call(tb.rows, 0), // put rows into array
 		i;
 	reverse = -((+reverse) || -1);
@@ -25,7 +25,7 @@ function makeSortable(table) {
 	var th = table.tHead, i;
 	th && (th = th.rows[0]) && (th = th.cells);
 	if (th) i = th.length;
-	else return; // if no `<thead class="centred">` then do nothing
+	else return; // if no `<thead>` then do nothing
 	while (--i >= 0) (function (i) {
 		var dir = 1;
 		th[i].addEventListener('click', function () {sortTable(table, i, (dir = 1 - dir))});
@@ -1882,7 +1882,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll nowrap">
 				<table class="curved centred tabular-oldstyle nowrap sidepad15" id="modechordcheatsheet">
-					<thead>
+					<thead class="centred">
 						<tr><th colspan="8">Mode chord cheat sheet</th></tr>
 					</thead>
 					<tbody>
@@ -2236,7 +2236,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="scalesizes" class="centred tabular-oldstyle nowrapprint light nowrap print95">
-					<thead>
+					<thead class="centred">
 						<tr>
 							<th class="toc-counter weight4 fixmobilefontsize" colspan="6">
 								<span lang="grc">Ἐπ&#8055;θετα πρ&#8057;ς ἀριθμο&#8059;ς τ&#8057;νων<br />
@@ -2361,7 +2361,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="pentatonicinversions" class="centred tabular-oldstyle nowrap printpadding8">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="7">The incorrect “upshift” hypothesis</th></tr>
 						<tr class="petitecaps toc-counter weight2">
 							<th colspan="2"><span class="weight0 smol accent">[7t]</span> &nbsp; Mode &nbsp; <span class="weight0 smol accent">[5t]</span></th><th colspan="2" class="leftborder"><span class="weight0 smol accent">[7t]</span> &nbsp; Piano keys &nbsp; <span class="weight0 smol accent">[5t]</span><th colspan="2" class="leftborder"><span class="weight0 smol accent">[7t]</span> &nbsp; Intervals &nbsp; <span class="weight0 smol accent">[5t]</span></th><th class="leftborder">Del</th>
@@ -2418,7 +2418,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="pentatonicinversionsdown" class="centred tabular-oldstyle nowrap printpadding8">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="7">The incorrect “downshift” hypothesis</th></tr>
 						<tr class="petitecaps toc-counter weight2">
 							<th colspan="2"><span class="weight0 smol accent">[7t]</span> &nbsp; Mode &nbsp; <span class="weight0 smol accent">[5t]</span></th><th colspan="2" class="leftborder"><span class="weight0 smol accent">[7t]</span> &nbsp; Piano keys &nbsp; <span class="weight0 smol accent">[5t]</span><th colspan="2" class="leftborder"><span class="weight0 smol accent">[7t]</span> &nbsp; Intervals &nbsp; <span class="weight0 smol accent">[5t]</span></th><th class="leftborder">Del</th>
@@ -2479,7 +2479,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="pentatonicinversionstritone" class="centred tabular-oldstyle nowrap printpadding10">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="7">How pentatonic transforms Ionian: The correct “tritone deletion” explanation</th></tr>
 						<tr class="petitecaps toc-counter weight2">
 							<th colspan="2"><span class="weight0 smol accent">[7t]</span> &nbsp; Mode &nbsp; <span class="weight0 smol accent">[5t]</span></th><th colspan="2" class="leftborder"><span class="weight0 smol accent">[7t]</span> &nbsp; Piano keys &nbsp; <span class="weight0 smol accent">[5t]</span><th colspan="2" class="leftborder"><span class="weight0 smol accent">[7t]</span> &nbsp; Intervals &nbsp; <span class="weight0 smol accent">[5t]</span></th><th class="leftborder">Del</th>
@@ -2573,7 +2573,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="pentatonicinversionsscaleorder" class="centred tabular-oldstyle nowrap printpadding10">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="7">How pentatonic transforms Ionian: The correct “root note” explanation</th></tr>
 						<tr class="petitecaps toc-counter weight2">
 							<th colspan="2"><span class="weight0 smol accent">[7t]</span> &nbsp; Mode &nbsp; <span class="weight0 smol accent">[5t]</span></th><th colspan="2" class="leftborder"><span class="weight0 smol accent">[7t]</span> &nbsp; Piano keys &nbsp; <span class="weight0 smol accent">[5t]</span><th colspan="2" class="leftborder"><span class="weight0 smol accent">[7t]</span> &nbsp; Intervals &nbsp; <span class="weight0 smol accent">[5t]</span></th><th class="leftborder">Del</th>
@@ -2691,7 +2691,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="pentatonicinversionsintervals" class="centred tabular-oldstyle nowrap printpadding10">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="7">How pentatonic transforms Ionian: Interval analysis (circle order)</th></tr>
 						<tr class="petitecaps toc-counter weight2">
 							<th colspan="2"><span class="weight0 smol accent">[7t]</span> &nbsp; Mode &nbsp; <span class="weight0 smol accent">[5t]</span></th><th colspan="2" class="leftborder"><span class="weight0 smol accent">[7t]</span> &nbsp; Piano keys &nbsp; <span class="weight0 smol accent">[5t]</span><th colspan="2" class="leftborder"><span class="weight0 smol accent">[7t]</span> &nbsp; Intervals &nbsp; <span class="weight0 smol accent">[5t]</span></th><th class="leftborder">Del</th>
@@ -2784,7 +2784,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="pentatonicinversionsintervalsscale" class="centred tabular-oldstyle nowrap printpadding10">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="7">How pentatonic transforms Ionian: Interval analysis (linear order)</th></tr>
 						<tr class="petitecaps toc-counter weight2">
 							<th colspan="2"><span class="weight0 smol accent">[7t]</span> &nbsp; Mode &nbsp; <span class="weight0 smol accent">[5t]</span></th><th colspan="2" class="leftborder"><span class="weight0 smol accent">[7t]</span> &nbsp; Piano keys &nbsp; <span class="weight0 smol accent">[5t]</span><th colspan="2" class="leftborder"><span class="weight0 smol accent">[7t]</span> &nbsp; Intervals &nbsp; <span class="weight0 smol accent">[5t]</span></th><th class="leftborder">Del</th>
@@ -3000,7 +3000,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="pentatonicintervalscircleorder" class="normal tabular-oldstyle sidepad8 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="13">Pentatonic interval spacing (circle of fourths order)</th></tr>
 						<tr class="accent weight2 petitecaps"><th>#</th><th colspan="2">Mode</th><th class="leftborder">1</th>                              <th class="left">2</th><th class="left">3</th><th class="left">4</th><th class="left">5</th><th class="leftborder leftpad15" colspan="7">Intervals</tr>
 					</thead>
@@ -3027,7 +3027,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 					<p>Note the notes in common to multiple modes of each scale:</p>
 
 					<div class="mobilescroll"><table id="landofconfusion" class="tabular-oldstyle nowrap">
-						<thead>
+						<thead class="centred">
 							<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="14">Land of Confusion</th></tr>
 							<tr class="petitecaps accent weight2"><th>Pentatonic mode</th><th colspan="5" class="mediumleftborder">Notes</th><th class="leftborder">Ionian modes</th><th colspan="5" class="mediumleftborder">Notes</th></tr>
 						</thead>
@@ -3118,7 +3118,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="tetrachordsandtrichordsandbearsohmy" class="tabular-oldstyle nowrap centred">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize">
 							<th colspan="14">Ionian tetrachords &amp; pentatonic trichords &amp; <em>synaphai</em>, oh my</th>
 						</tr>
@@ -3184,7 +3184,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 				<li>
 					<p>Both scales are primarily composed of two identical interval collections, summing to five semitones each.</p>
 					<div class="mobilescroll"><table id="buildingblocks" class="normal tabular-oldstyle sidepad8 nowrap centred">
-						<thead>
+						<thead class="centred">
 							<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="5">Ionian & pentatonic building blocks</th></tr>
 							<tr class="accent petitecaps weight2"><th>Scale</th><th>n-chord</th><th>Notes</th><th>Intervals</th><th>Outlier</th></tr>
 						</thead>
@@ -3201,7 +3201,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 					<p>Since the outliers differ by a semitone, the sole result on the scale’s harmonic composition is to move a single note by a semitone:</p>
 					<div class="mobilescroll">
 						<table id="synapheswap" class="normal tabular-oldstyle sidepad8 nowrap centred">
-							<thead>
+							<thead class="centred">
 								<tr class="toc-counter weight4"><th colspan="3">Outcome of swapping n-chord with synaphe</th></tr>
 								<tr class="accent petitecaps weight2"><th>Outlier</th><th>Outlier moves</th><th>Note moves</th></tr>
 							</thead>
@@ -3273,7 +3273,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="hendecatonictransformation" class="centred curved sidepad6 nowrap tabular-oldstyle">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight5"><th colspan="24">Transforming the hendecatonic scale</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">#</th><th class="leftborder">1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th colspan="11" class="leftborder">Intervals</th></tr>
 					</thead>
@@ -3538,7 +3538,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="scalerotationskip" class="normal tabular-oldstyle sidepad8 nowrap centred">
-					<thead>
+					<thead class="centred">
 						<tr><th class="toc-counter weight4 fixmobilefontsize" colspan="6">Note movements and the 12-TET chromatic scale</th></tr>
 						<tr class="accent weight2 petitecaps">
 							<th colspan="4">Semitones</th>
@@ -3685,9 +3685,9 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="alternatingheptamodedetailed" class="curved centred normal tabular-oldstyle sidepad8 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight5 fixmobilefontsize"><th colspan="16">Alternating heptamode: A closer examination</th></tr>
-						<tr class="petite-caps accent weight2"><th>Mode</th><th>C&sup1;</th><th>D<span class="musicsymbol">♭</span>&sup1;</th><th>E<span class="musicsymbol">♭</span>&sup1;</th><th>E&sup1;</th><th>F<span class="musicsymbol">♯</span>&sup1;</th><th>G&sup1;</th><th>A&sup1;</th><th>B<span class="musicsymbol">♭</span>&sup1;</th><th>C&sup2;</th><th>D<span class="musicsymbol">♭</span>&sup2;</th><th>E<span class="musicsymbol">♭</span>&sup2;</th><th>E&sup2;</th><th>F<span class="musicsymbol">♯</span>&sup2;</th><th>G&sup2;</th><th>A&sup2;</th></tr>
+						<tr class="petitecaps accent weight2"><th>Mode</th><th>C&sup1;</th><th>D<span class="musicsymbol">♭</span>&sup1;</th><th>E<span class="musicsymbol">♭</span>&sup1;</th><th>E&sup1;</th><th>F<span class="musicsymbol">♯</span>&sup1;</th><th>G&sup1;</th><th>A&sup1;</th><th>B<span class="musicsymbol">♭</span>&sup1;</th><th>C&sup2;</th><th>D<span class="musicsymbol">♭</span>&sup2;</th><th>E<span class="musicsymbol">♭</span>&sup2;</th><th>E&sup2;</th><th>F<span class="musicsymbol">♯</span>&sup2;</th><th>G&sup2;</th><th>A&sup2;</th></tr>
 					</thead>
 					<tbody>
 						<tr>                     <td class="right rightborder"><span class="hidden"></span><a href="https://ianring.com/musictheory/scales/1243" target="_blank" rel="noopener noreferrer" class="noprintlink">1212132</a><span class="hidden">121213</span></td><td class="accent">C</td><td>D<span class="musicsymbol">♭</span></td><td>E<span class="musicsymbol">♭</span></td><td>E</td><td class="orange">F<span class="musicsymbol">♯</span></td><td>G</td><td> </td><td>B<span class="musicsymbol">♭</span></td><td> </td><td>  </td><td>  </td><td> </td><td>  </td><td> </td><td> </td></tr>
@@ -3743,7 +3743,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			<p class="light">Melodic Phrygian transforms as follows:</p>
 
 			<div class="mobilescroll" id="neapolitanmajortable"><table id="melodicphrygiantable" class="normal tabular-oldstyle sidepad6 nowrap">
-				<thead>
+				<thead class="centred">
 					<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="16">Analyzing the melodic Phrygian scale</th></tr>
 					<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th>
 						<th class="leftborder leftpad15">1</th>                              <th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad15">7</th>
@@ -3796,7 +3796,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			<p class="light">Once again, trying to use all seven note names paints a misleading picture. It looks like more than one note is moving per scale transformation until we rename the notes. In the following table, I’ve renamed C<span class="musicsymbol">♭</span> to B<span class="musicsymbol">♮</span>, E<span class="musicsymbol">♯</span> to F<span class="musicsymbol">♮</span>, E<span class="musicsymbol">♭</span> to D<span class="musicsymbol">♯</span>, G<span class="musicsymbol">♭</span> to F<span class="musicsymbol">♯</span>, A<span class="musicsymbol">𝄫</span> to G<span class="musicsymbol">♮</span>, A<span class="musicsymbol">♭</span> to G<span class="musicsymbol">♯</span>, B<span class="musicsymbol">𝄫</span> to A<span class="musicsymbol">♮</span>, and B<span class="musicsymbol">♭</span> to A<span class="musicsymbol">♯</span>. I’ve also reshuffled the modes to put melodic Phrygian at the bottom, intensified the border each time the root note moves, and highlighted the note each scale transformation moves. Since the note moves by a whole step each time, we skip half the possible transpositions. This set gives us melodic Phrygian on A<span class="musicsymbol">♯</span>, G<span class="musicsymbol">♯</span>, F<span class="musicsymbol">♯</span>, E, D, and C; and its other modes on B, A, G, F, D<span class="musicsymbol">♯</span>, and C<span class="musicsymbol">♯</span>.</p>
 
 			<div class="mobilescroll" id="neapolitanmajortransformations"><table id="melodicphrygiantransformations" class="normal tabular-oldstyle sidepad6 nowrap">
-				<thead>
+				<thead class="centred">
 					<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="16">Transforming the melodic Phrygian scale</th></tr>
 					<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th>
 						<th class="leftborder leftpad15">1</th>                              <th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad15">7</th>
@@ -4025,7 +4025,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="apatheticminorandpacificonc" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="16">Apathetic minor and Pacific on C</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th>
 							<th class="leftborder leftpad15">1</th>                              <th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad15">7</th>
@@ -4057,7 +4057,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="apatheticminorandpacificoncsimplified" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="16">Apathetic minor and Pacific on C (simplified)</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th>
 							<th class="leftborder leftpad15">1</th>                              <th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad15">7</th>
@@ -4089,7 +4089,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="apatheticminortransformations" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="16">Single-note transformations of apathetic minor</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th>
 							<th class="leftborder leftpad15">1</th>                              <th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad15">7</th>
@@ -4117,7 +4117,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="pacifictransformations" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="16">Single-note transformations of Pacific</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th>
 							<th class="leftborder leftpad15">1</th>                              <th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad15">7</th>
@@ -4151,7 +4151,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="notedistributions" class="curved centred tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr><th colspan="13" class="toc-counter weight4 fixmobilefontsize">Note distributions across parallel modes</th></tr>
 						<tr class="accent weight2 petitecaps"><th class="rightborder">Scale</th><th class="leftpad10">C<span style="visibility: hidden;">♮</span></th><th>C<span class="musicsymbol">♯</span></th><th>D<span style="visibility: hidden;">♮</span></th><th>D<span class="musicsymbol">♯</span></th><th>E<span style="visibility: hidden;">♮</span></th><th>F<span style="visibility: hidden;">♮</span></th><th>F<span class="musicsymbol">♯</span></th><th>G<span style="visibility: hidden;">♮</span></th><th>G<span class="musicsymbol">♯</span></th><th>A<span style="visibility: hidden;">♮</span></th><th>A<span class="musicsymbol">♯</span></th><th class="rightpad8">B<span style="visibility: hidden;">♮</span></th></td>
 					</thead>
@@ -4448,7 +4448,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="tetratonicionian" class="centred curved sidepad8 tabular-oldstyle">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight3"><th colspan="12">Tetratonic truncation of Ionian</th></tr>
 						<tr class="accent weight2 petitecaps"><th>RID</th><th>MID</th><th>SID</th><th>IID</th><th class="leftborder">1</th><th>2</th><th>3</th><th>4</th><th colspan="4" class="leftborder">Intervals</th></tr>
 					</thead>
@@ -4472,7 +4472,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="hexatonicionian" class="centred curved sidepad8 tabular-oldstyle">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight3"><th colspan="16">Hexatonic truncation of Ionian (semitone transposition)</th></tr>
 						<tr class="accent weight2 petitecaps"><th>RID</th><th>MID</th><th>SID</th><th>IID</th><th class="leftborder">1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th colspan="6" class="leftborder">Intervals</th></tr>
 					</thead>
@@ -4509,7 +4509,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="hexatonicionian2" class="centred curved sidepad8 tabular-oldstyle">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight3"><th colspan="16">Hexatonic truncation of Ionian (tritone transposition)</th></tr>
 						<tr class="accent weight2 petitecaps"><th>RID</th><th>MID</th><th>SID</th><th>IID</th><th class="leftborder">1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th colspan="6" class="leftborder">Intervals</th></tr>
 					</thead>
@@ -4534,7 +4534,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			
 			<div class="mobilescroll">
 				<table id="octatonicionian" class="centred curved sidepad8 tabular-oldstyle">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight3"><th colspan="20">Octatonic expansions of Ionian</th></tr>
 						<tr class="accent weight2 petitecaps"><th>RID</th><th>MID</th><th>SID</th><th>IID</th><th class="leftborder">1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th colspan="8" class="leftborder">Intervals</th></tr>
 					</thead>
@@ -6195,7 +6195,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="harmonicandmelodicminordelta" class="normal tabular-oldstyle sidepad6 print90 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="16">Harmonic minor & melodic minor’s “circle of fifths” progressions</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad15">1</th>                              <th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad15">7</th>
@@ -6862,7 +6862,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 					</ol>
 					<p>We can thus consider melodic minor a sort of midpoint between two transformations of harmonic minor:</p>
 					<div class="mobilescroll"><table id="oneweirdtrick" class="nopagebreak nowrap tabular-oldstyle">
-						<thead>
+						<thead class="centred">
 							<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="3">One weird trick to transform harmonic minor to melodic minor</th></tr>
 							<tr class="accent weight2 petitecaps"><th>Harmonic minor &minus; &frac12;</th><th>Melodic minor</th><th>Harmonic minor + &frac12;</th></tr>
 						</thead>
@@ -6994,7 +6994,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="thresholdoftransformation" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="16">Threshold of Transformation</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad15">1</th>                              <th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad15">7</th>
@@ -7018,7 +7018,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="expandingtransformations" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="16">4. Expand, expand, expand. Clear forest, make land, fresh blood on hands</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad15">1</th>                              <th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad15">7</th>
@@ -7208,7 +7208,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="expandingtransformationscircleoffifths" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="16">5. Why just shells? Why limit yourself? She sells seashells; sell oil as well</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad15">1</th>                              <th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad15">7</th>
@@ -7405,7 +7405,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="expandingtransformationsinversions" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="16">6. Guns, sell stocks, sell diamonds, sell rocks, sell water to a fish, sell the time to a clock</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad15">1</th>                              <th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad15">7</th>
@@ -7713,7 +7713,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="reflectionsofreality" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="16">7. Press on the gas, take your foot off the brakes; then run to be the president of the United States</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad15">1</th>                              <th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad15">7</th>
@@ -8027,7 +8027,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			<p class="light">One obvious symmetrical scale can’t be produced with a single-note transformation to the Ionian scale (though we <em>can</em> produce it by swapping two intervals; it’s also equivalent to the whole-tone scale with a note added). Its interval distribution is quite far from uniform, and it’s also all but impossible to relate to any sort of circle of fifths order. We’ve already studied it at length, but I haven’t shown it with every mode rooted on C, so here it is.</p>
 
 			<div class="mobilescroll"><table id="nonuniformsymmetry" class="normal tabular-oldstyle sidepad6 nowrap">
-				<thead>
+				<thead class="centred">
 					<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="16">8. Big smile, mate; big wave, that’s great; now the truth is overrated; tell lies out the gate</th></tr>
 					<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 						<th class="leftborder leftpad15">1</th>                              <th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad15">7</th>
@@ -8078,7 +8078,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			<p class="light">I’m also bizarrely partial to the Major Phyrgian scale, which has its own fearful symmetry, to coin a phrase. It’s more closely related to the Ancient Greek chromatic genus, which I cover below in the section on Ancient Greek harmony, than it is to the Ionian scale. We’ll therefore revisit it later.</p>
 
 			<div class="mobilescroll"><table id="fearfulsymmetry" class="normal tabular-oldstyle sidepad6 nowrap">
-				<thead>
+				<thead class="centred">
 					<tr class="accent weight4 print95 fixmobilefontsize"><th colspan="16">9. Polarise the people; controversy is the game; it don’t matter if they hate you if they all say your name</th></tr>
 					<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 						<th class="leftborder leftpad15">1</th>                              <th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad15">7</th>
@@ -8160,7 +8160,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 				<li>Ionian transposes into unique pitch sets for each note of the chromatic scale. (I transposed the scale by a perfect fifth each time so that each row only changes one note from the previous scale. I’ve also highlighted the root in <span class="hue120 weight2">green</span>, and I listed the root notes of all seven modes on the left. Note that for each row, rearranging the right set of notes into circle of fifths order gets you the left set of notes; likewise, rearranging the left set of notes into linear order gets you the right set of notes.)
 					<div class="mobilescroll">
 						<table class="centred sidepad4 weight2 tabular-oldstyle nowrap" id="ionianpitchsets">
-							<thead>
+							<thead class="centred">
 								<tr class="toc-counter weight5"><th colspan="20">Pitch sets across the chromatic scale</th></tr>
 								<tr class="accent petitecaps">
 									<th class="norightpad">Loc</th>
@@ -8339,7 +8339,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			<p class="light">Since the whole-tone scale repeats a single interval six times (<strong class="accent">W</strong>-<strong class="accent">W</strong>-<strong class="accent">W</strong>-<strong class="accent">W</strong>-<strong class="accent">W</strong>-<strong class="accent">W</strong>), it has only one mode (i.e., itself) that may only be made from two sets of notes:</p>
 
 			<table id="wholetonepermutations" class="nopagebreak centred tabular-oldstyle" style="vertical-align: middle;">
-				<thead>
+				<thead class="centred">
 					<tr class="toc-counter weight5 fixmobilefontsize">
 						<th colspan="7">Whole-tone note sets</th>
 					</tr>
@@ -8378,7 +8378,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			<p class="light">Multiplying one mode by six repetitions by two note sets gives us a total of twelve transpositions:</p>
 
 			<div class="mobilescroll"><table id="wholetonetransposition" class="nopagebreak centred tabular-oldstyle nowrap" style="vertical-align: middle;">
-				<thead>
+				<thead class="centred">
 					<tr class="toc-counter weight5 fixmobilefontsize">
 						<th colspan="15">Transpositions of the whole-tone scale</th>
 					</tr>
@@ -8501,7 +8501,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			<p class="light">The octatonic scale (<strong class="accent">H-W</strong>-<strong class="accent">H-W</strong>-<strong class="accent">H-W</strong>-<strong class="accent">H-W</strong>), Messiaen’s <a href="https://ianring.com/musictheory/scales/1755" target="_blank" rel="noopener noreferrer" class="underline songlink weight5thickness">second mode of limited transposition</a>, repeats a two-note pattern every three half-steps. Since its pattern has only two notes, it has only two modes:</p>
 
 			<table id="mode2modes" class="centred tabular-oldstyle" style="vertical-align: middle;">
-				<thead>
+				<thead class="centred">
 					<tr class="toc-counter weight5 fixmobilefontsize">
 						<th colspan="9">The second mode’s modes</th>
 					</tr>
@@ -8546,7 +8546,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			<p class="light">And since its pattern spans three half-steps, there are only three possible note sets:</p>
 
 			<table id="mode2notes" class="centred tabular-oldstyle" style="vertical-align: middle;">
-				<thead>
+				<thead class="centred">
 					<tr class="toc-counter weight5 fixmobilefontsize">
 						<th colspan="9">The second mode’s notes</th>
 					</tr>
@@ -8612,7 +8612,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="mode2transpositions" class="nopagebreak centred tabular-oldstyle nowrap" style="vertical-align: middle;">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight5 fixmobilefontsize">
 							<th colspan="22">Transposing the second mode of limited transposition</th>
 						</tr>
@@ -9591,7 +9591,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 					<p><span class="translucent">Whole-tone:</span> An <a href="https://ianring.com/musictheory/scales/273"  target="_blank" rel="noopener noreferrer" class="underline songlink weight5thickness">augmented chord</a>.</p>
 					<div class="mobilescroll">
 						<table id="augmentedtransposition" class="centred tabular-oldstyle nowrap" style="vertical-align: middle;">
-							<thead>
+							<thead class="centred">
 								<tr class="toc-counter weight5 fixmobilefontsize">
 									<th colspan="16">Transposing the augmented chord</th>
 								</tr>
@@ -9677,7 +9677,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 					<p><span class="translucent">Octatonic:</span> A <a href="https://ianring.com/musictheory/scales/585"  target="_blank" rel="noopener noreferrer" class="underline songlink weight5thickness">diminished seventh chord</a>.</p>
 					<div class="mobilescroll">
 						<table id="diminishedseventhtranspositions" class="centred tabular-oldstyle nowrap printpadding8 print30toleft" style="vertical-align: middle;">
-							<thead>
+							<thead class="centred">
 								<tr class="toc-counter weight5 fixmobilefontsize">
 									<th colspan="20">Transposing the diminished seventh chord</th>
 								</tr>
@@ -9842,7 +9842,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="chromaticscalepermutations" class="tabular-oldstyle sidepad8 centred">
-					<thead>
+					<thead class="centred">
 						<tr class="weight5 toc-counter fixmobilefontsize">
 							<th colspan="13">Permuatations of the chromatic scale</th>
 						</tr>
@@ -9875,7 +9875,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div id="moltsataglance">
 				<table class="tabular-oldstyle noprint">
-					<thead>
+					<thead class="centred">
 						<tr><th colspan="3" class="weight5 toc-counter fixmobilefontsize">MoLTs at a glance</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="3" style="text-align: justify; text-align-last: justify;">Notes &nbsp; &nbsp; Intervals &nbsp; &nbsp; Modes</th></tr>
 					</thead>
@@ -9963,7 +9963,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 				</table>
 
 				<table class="tabular-oldstyle noscreen sidepad8">
-					<thead>
+					<thead class="centred">
 						<tr><th colspan="12" class="weight5 toc-counter fixmobilefontsize">MoLTs at a glance</th></tr>
 						<tr class="accent weight2 petitecaps" style="writing-mode: sideways-rl; text-orientation: sideways;">
 							<th class="rightpad8 lightrightborder">Notes</th>         <th class="leftpad8 rightpad8 lightrightborder" style="writing-mode: initial; text-orientation: initial;">Intervals<br /><span class="weight0">(semitones)</span></th><th class="leftpad8 rightpad8 rightborder">Modes</th>
@@ -10039,7 +10039,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="limitedtranspositionnotedistributions" class="curved centred normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr><th colspan="13" class="toc-counter weight4 fixmobilefontsize">Note distributions of parallel modes of limited transposition</th></tr>
 						<tr class="accent weight2 petitecaps" style="padding: 0px 12px;"><th class="rightborder">Scale</th><th class="leftpad12">C<span style="visibility: hidden;">♮</span></th><th>C<span class="musicsymbol">♯</span></th><th>D<span style="visibility: hidden;">♮</span></th><th>D<span class="musicsymbol">♯</span></th><th>E<span style="visibility: hidden;">♮</span></th><th>F<span style="visibility: hidden;">♮</span></th><th>F<span class="musicsymbol">♯</span></th><th>G<span style="visibility: hidden;">♮</span></th><th>G<span class="musicsymbol">♯</span></th><th>A<span style="visibility: hidden;">♮</span></th><th>A<span class="musicsymbol">♯</span></th><th style="padding: 0px 12px 0px 6px;">B<span style="visibility: hidden;">♮</span></th></td>
 					</thead>
@@ -10070,7 +10070,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="limitedtranspositionnotedistributionsadjusted" class="curved centred normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr><th colspan="13" class="toc-counter weight4 fixmobilefontsize">Note distributions of parallel modes of limited transposition (adjusted for inflation)</th></tr>
 						<tr class="accent weight2 petitecaps" style="padding: 0px 12px;"><th class="rightborder">Scale</th><th class="leftpad12">C<span style="visibility: hidden;">♮</span></th><th>C<span class="musicsymbol">♯</span></th><th>D<span style="visibility: hidden;">♮</span></th><th>D<span class="musicsymbol">♯</span></th><th>E<span style="visibility: hidden;">♮</span></th><th>F<span style="visibility: hidden;">♮</span></th><th>F<span class="musicsymbol">♯</span></th><th>G<span style="visibility: hidden;">♮</span></th><th>G<span class="musicsymbol">♯</span></th><th>A<span style="visibility: hidden;">♮</span></th><th>A<span class="musicsymbol">♯</span></th><th style="padding: 0px 12px 0px 6px;">B<span style="visibility: hidden;">♮</span></th></td>
 					</thead>
@@ -10113,7 +10113,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="notedistributionsagain" class="curved centred normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr><th colspan="13" class="toc-counter weight4 fixmobilefontsize">Note distributions across parallel modes (…again‽ But that trick never works!)</th></tr>
 						<tr class="accent weight2 petitecaps"><th class="rightborder">Scale</th><th>C<span style="visibility: hidden;" class="musicsymbol">♮</span></th><th>C<span class="musicsymbol">♯</span></th><th>D<span class="musicsymbol" style="visibility: hidden;">♮</span></th><th>D<span class="musicsymbol">♯</span></th><th>E<span class="musicsymbol" style="visibility: hidden;">♮</span></th><th>F<span class="musicsymbol" style="visibility: hidden;">♮</span></th><th>F<span class="musicsymbol">♯</span></th><th>G<span class="musicsymbol" style="visibility: hidden;">♮</span></th><th>G<span class="musicsymbol">♯</span></th><th>A<span style="visibility: hidden;">♮</span></th><th>A<span class="musicsymbol">♯</span></th><th>B<span style="visibility: hidden;">♮</span></th></td>
 					</thead>
@@ -10358,7 +10358,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 					<div class="mobilescroll">
 						<table id="microtonallimitedtransportation" class="centred tabular-oldstyle nowrap">
-							<thead>
+							<thead class="centred">
 								<tr><th colspan="4" class="toc-counter weight5 fixmobilefontsize">The 12-tone chromatic scale as a mode of limited microtonal transposition</th></tr>
 								<tr class="petitecaps accent weight2"><th>In <em><code class="accent weight6">x</code></em>-TET:</th><th>the 12-TCS has <em><code class="accent weight6">x</code></em> / 12 modes:</th><th>the same number <em><code class="accent weight6">y</code></em> has in 12-TET:</th></tr>
 							</thead>
@@ -10435,7 +10435,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="reflectivesymmetry1" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="5">One-note reflective symmetry: the octave</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad15 rightpad15">1</th>
@@ -10453,7 +10453,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="reflectivesymmetry2" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="7">Two-note reflective symmetry: the tritone</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad10">1</th><th class="rightpad10">2</th>
@@ -10471,7 +10471,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="reflectivesymmetry3" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="9">Three-note reflective symmetry (five scales, five modes)</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad10">1</th><th>2</th><th class="rightpad10">3</th>
@@ -10493,7 +10493,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="reflectivesymmetry4" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="11">Tetratonic reflective symmetry (three scales, five modes)</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad10">1</th><th>2</th><th>3</th><th class="rightpad10">4</th>
@@ -10515,7 +10515,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="reflectivesymmetry5" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="13">Pentatonic reflective symmetry (ten scales, ten modes)</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad10">1</th><th>2</th><th>3</th><th>4</th><th class="rightpad10">5</th>
@@ -10542,7 +10542,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="reflectivesymmetry6" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="15">Hexatonic reflective symmetry (six scales, ten modes)</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad10">1</th><th>2</th><th>3</th><th>4</th><th>5</th><th class="rightpad10">6</th>
@@ -10593,7 +10593,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="reflectivesymmetry7" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="17">Heptatonic reflective symmetry (ten scales, ten modes)</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad10">1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad10">7</th>
@@ -10620,7 +10620,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="reflectivesymmetry8" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="19">Octatonic reflective symmetry (five scales, ten modes)</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad10">1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th class="rightpad10">8</th>
@@ -10647,7 +10647,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="reflectivesymmetry9" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="21">Enneatonic reflective symmetry (five scales, five modes)</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad10">1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th class="rightpad10">9</th>
@@ -10669,7 +10669,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="reflectivesymmetry10" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="22">Decatonic reflective symmetry (three scales, five modes)</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad15">1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th class="rightpad15">A</th>
@@ -10690,7 +10690,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="reflectivesymmetry11" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="24">Hendecatonic reflective symmetry (one scale, one mode)</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad15">1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>A</th><th class="rightpad15">B</th>
@@ -10707,7 +10707,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="reflectivesymmetry12" class="normal tabular-oldstyle sidepad6 printpadding4 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="26">Dodecatonic reflective symmetry (the chromatic scale)</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad15">1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>A</th><th>B</th><th class="rightpad15">C</th>
@@ -10734,7 +10734,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<!-- <div class="mobilescroll">
 				<table id="symmetricalcomplements" class="normal tabular-oldstyle nowrap">
-					<thead>
+					<thead class="centred">
 						<tr><th colspan="11" class="accent weight4">Symmetrical scale complements</th></tr>
 					</thead>
 					<tbody class="centred">
@@ -10745,7 +10745,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			</div> -->
 			<div class="mobilescroll">
 				<table id="symmetricalcomplements" class="normal tabular-oldstyle nowrap centred sidepad6">
-					<thead>
+					<thead class="centred">
 						<tr><th colspan="16" class="toc-counter weight5 bottomborder">Symmetrical scale complements (5 & 7)</th></tr>
 						<tr style="display: none;"><th colspan="16"></th></tr>
 					</thead>
@@ -11144,7 +11144,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="symmetricalcomplements2" class="normal tabular-oldstyle nowrap centred sidepad6">
-					<thead>
+					<thead class="centred">
 						<tr><th colspan="16" class="toc-counter weight5">Symmetrical scale complements (3 & 9)</th></tr>
 						<tr class="petitecaps accent weight2"><th colspan="2">Three-note</th><th class="mediumleftborder" colspan="3">Intervals</th><th class="leftborder" colspan="2">Enneatonic</th><th class="mediumleftborder" colspan="9">Intervals</th></tr>
 					</thead>
@@ -11209,7 +11209,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="translationalsymmetry4" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="11">Tetratonic translational symmetry (twelve additional scales)</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad10">1</th><th>2</th><th>3</th><th class="rightpad10">4</th>
@@ -11280,7 +11280,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="translationalsymmetry6" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="15">Hexatonic translational symmetry (fourteen additional scales)</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad15">1</th><th>2</th><th>3</th><th>4</th><th>5</th><th class="rightpad15">6</th>
@@ -11390,7 +11390,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="translationalsymmetry8" class="normal tabular-oldstyle sidepad6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="19">Octatonic translational symmetry (ten additional scales)</th></tr>
 						<tr class="accent weight2 petitecaps"><th colspan="2">Mode</th> 
 							<th class="leftborder leftpad15">1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th class="rightpad15">8</th>
@@ -11489,7 +11489,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			<p class="light">As I mentioned, all achiral scales have achiral complements. I also mentioned a caveat: the chromatic scale’s complement, the null set, shares some characteristics of a divide by zero error. In the context of scale complements, however, I’m willing to count it as one. Perhaps more importantly, Forte counts it as a pitch class. Bearing that in mind, the achiral scales break down as follows:</p>
 
 			<table id="translationalsymmetrycount" class="normal tabular-oldstyle sidepad8 nowrap centred">
-				<thead>
+				<thead class="centred">
 					<tr class="toc-counter weight5"><th colspan="5">Achiral scales by size</th></tr>
 					<tr class="petitecaps accent weight2"><th colspan="4">Notes</th><th class="leftborder">Scales</th></tr>
 				</thead>
@@ -11531,7 +11531,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			
 			<div class="mobilescroll">
 				<table id="selfcomplementstable" class="normal tabular-oldstyle sidepad6 nowrap centred">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight5"><th colspan="16">Self-complementing scales</th></tr>
 						<tr class="petitecaps accent weight2">
 							<th>ID</th>
@@ -11696,7 +11696,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<!-- <div class="mobilescroll mobilenowrap">
 				<table class="curved middle centred print85 forceprintpadding4">
-					<thead>
+					<thead class="centred">
 						<tr><th colspan="13" class="toc-counter weight5">Negative harmony: Transformations by root</th></tr>
 						<tr class="petitecaps weight3"><th style="border-top-left-radius: 0px;" class="rightborder accent"><span class="dotted" title="Root">Rt</span>→<br><span class="dotted" title="note shift (in semitones, possibly ± an integer number of octaves)">∆st</span>↓</th>     <th colspan="2" class="rightborder"><span class="hue120">A</span><br><span class="hue300">D<span class="musicsymbol">♯</span>/E<span class="musicsymbol">♭</span></span></th> <th colspan="2" class="rightborder"><span class="hue120">A<span class="musicsymbol">♯</span>/B<span class="musicsymbol">♭</span></span><br><span class="hue300">E</span></th><th colspan="2" class="rightborder"><span class="hue120">B</span><br><span class="hue300">F</span></th>       <th colspan="2" class="rightborder"><span class="hue120">C</span><br><span class="hue300">F<span class="musicsymbol">♯</span>/G<span class="musicsymbol">♭</span></span></th>      <th colspan="2" class="rightborder"><span class="hue120">C<span class="musicsymbol">♯</span>/D<span class="musicsymbol">♭</span></span><br><span class="hue300">G</span></th>    <th colspan="2" style="border-top-right-radius: 0px;"><span class="hue120">D</span><br><span class="hue300">G<span class="musicsymbol">♯</span>/A<span class="musicsymbol">♭</span></span></th></tr>
 					</thead>
@@ -11719,7 +11719,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll mobilenowrap" id="negativeharmonynotebasedsharps">
 				<table class="curved middle centred sidepad8">
-					<thead class="nopagebreak">
+					<thead class="nopagebreak centred">
 						<tr>
 							<th style="border-bottom-left-radius: 0px; border-bottom-right-radius: 0px;" class="rightborder toc-counter weight5 bottomborder" colspan="13">Negative harmony output (notes, no flats in input)</th>
 						<tr>
@@ -11762,7 +11762,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll mobilenowrap" id="negativeharmonynotebasedflats">
 				<table class="curved middle centred sidepad8">
-					<thead class="nopagebreak">
+					<thead class="nopagebreak centred">
 						<tr>
 							<th style="border-bottom-left-radius: 0px; border-bottom-right-radius: 0px;" class="toc-counter weight5 bottomborder" colspan="13">Negative harmony output (notes, no sharps in input)</th>
 						<tr>
@@ -11847,7 +11847,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll mobilenowrap" id="negativeharmonydegreebasedsharps">
 				<table class="curved middle centred sidepad8">
-					<thead class="nopagebreak">
+					<thead class="nopagebreak centred">
 						<tr>
 							<th style="border-bottom-left-radius: 0px; border-bottom-right-radius: 0px;" class="toc-counter weight5 bottomborder" colspan="13">Negative harmony output (scale degrees, no flats in input)</th>
 						<tr>
@@ -11880,7 +11880,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll mobilenowrap" id="negativeharmonydegreebasedflats">
 				<table class="curved middle centred sidepad8">
-					<thead class="nopagebreak">
+					<thead class="nopagebreak centred">
 						<tr>
 							<th style="border-bottom-left-radius: 0px; border-bottom-right-radius: 0px;" class="toc-counter weight5 bottomborder" colspan="13">Negative harmony output (scale degrees, no sharps in input)</th>
 						<tr>
@@ -12130,7 +12130,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="intervalkey" class="tabular-oldstyle nowrap">
-					<thead>
+					<thead class="centred">
 						<tr><th class="toc-counter weight5 fixmobilefontsize" colspan="9">Interval key</th></tr>
 						<tr class="accent weight2 petitecaps"><th class="rightborder">#</th>                             <th>Interval</th>    <th>Tone</th>           <th class="rightpad2" colspan="3">Exact</th>                                                                                                                                                              <th class="leftpad2 rightpad2"></th>                          <th class="leftpad2">Approximate</th></tr>
 					</thead>
@@ -12212,7 +12212,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table class="curved tabular-oldstyle nowrap printpadding8" id="pythagoreanvsmodern">
-					<thead>
+					<thead class="centred">
 						<tr>
 							<th colspan="7" class="toc-counter weight5">A comparison of Pythagorean tuning &amp; twelve-tone equal temperament</th>
 						</tr>
@@ -12257,7 +12257,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			
 			<div class="mobilescroll">
 				<table class="curved tabular-oldstyle nowrap sidepad8 printpadding4" id="pythagoreanintervaldivision">
-					<thead>
+					<thead class="centred">
 						<tr>
 							<th colspan="9" class="centred toc-counter weight5">Pythagorean interval division (or is it subtraction?)</th>
 						</tr>
@@ -12324,7 +12324,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table class="curved tabular-oldstyle nowrap sidepad8 printpadding4" id="pythagoreanfibonaccisequence">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight5"><th colspan="5">The Fibonacci sequence in Pythagorean tuning</th></tr>
 						<tr class="accent weight2 petitecaps"><th>Ratio</th><th>Interval jump</th><th colspan="3">Example</th></tr>
 					</thead>
@@ -13301,7 +13301,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="diatonictonoinoteslinear" class="normal tabular-oldstyle sidepad8 printpadding6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="14">Chromatic <em>tonos</em> note distribution (linear order)</em></th></tr>
 						<tr class="accent weight2 petitecaps"><th>#</th><th>Chromatic <em>tonos</em></th><th>C</th><th>C♯</th><th>D</th><th>D♯</th><th>E</th><th>F</th><th>F♯</th><th>G</th><th>G♯</th><th>A</th><th>A♯</th><th>B</th></tr>
 					</thead>
@@ -13335,7 +13335,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="diatonictonoinotescyclical" class="normal tabular-oldstyle sidepad8 printpadding6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="14">Chromatic <em>tonos</em> note distribution (cyclical order)</em></th></tr>
 						<tr class="accent weight2 petitecaps"><th>#</th><th>Chromatic <em>tonos</em></th><th>C</th><th>C♯</th><th>D</th><th>D♯</th><th>E</th><th>F</th><th>F♯</th><th>G</th><th>G♯</th><th>A</th><th>A♯</th><th>B</th></tr>
 					</thead>
@@ -13369,7 +13369,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="diatonictonoinotescyclical" class="normal tabular-oldstyle sidepad8 printpadding6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="14">Chromatic <em>tonos</em> note distribution (aligned <em>synaphe</em> order)</em></th></tr>
 						<tr class="accent weight2 petitecaps"><th>#</th><th>Chromatic <em>tonos</em></th><th>C</th><th>C♯</th><th>D</th><th>D♯</th><th>E</th><th>F</th><th>F♯</th><th>G</th><th>G♯</th><th>A</th><th>A♯</th><th>B</th></tr>
 					</thead>
@@ -13412,7 +13412,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			<p class="light">One possibility is that they erroneously thought the Greeks described their tetrachords in ascending order. Four of our modern modes also had multiple names, and they borrowed three of these from the Ancient Greek <em>tonoi</em>: their Hypodorian was our Aeolian, their Hypophrygian was our Locrian, and their Hypolydian was our Ionian.</p>
 
 			<div class="mobilescroll"><table id="diatonictonoimedieval" class="normal tabular-oldstyle sidepad8 printpadding6 nowrap">
-				<thead>
+				<thead class="centred">
 					<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="17">Medieval names for the Greek diatonic <em>tonoi</em></th></tr>
 					<tr class="accent weight2 petitecaps"><th>Ancient</th><th>Medieval</th><th>Modern</th><th class="leftborder leftpad15">1</th>                              <th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad15">7</th><th class="leftborder leftpad15" colspan="7">Intervals</tr>
 				</thead>
@@ -13471,7 +13471,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="diatonictetrachordinversions" class="normal tabular-oldstyle sidepad8 printpadding6 nowrap">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight4 fixmobilefontsize"><th colspan="17">Inverting the Greek diatonic tetrachord</th></tr>
 						<tr class="accent weight2 petitecaps"><th>Original</th><th>Reversed</th><th>Modern</th><th class="leftborder leftpad15">1</th>                              <th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th class="rightpad15">7</th><th class="leftborder leftpad15" colspan="7">Intervals</tr>
 					</thead>
@@ -13565,7 +13565,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			<div class="mobilescroll">
 
 				<table id="aredshiftmistake" class="nopagebreak nowrap tabular-oldstyle weight5thickness">
-					<thead>
+					<thead class="centred">
 						<tr class="weight5 toc-counter fixmobilefontsize"><th colspan="6">Modes and the notes they redshift</th></tr>
 						<tr class="accent weight2 petitecaps"> <th>#</th> <th class="lightleftborder">Modern</th>     <th class="lightleftborder">Medieval</th>   <th class="leftborder">Greek</th>        <th class="leftborder" colspan="2">Redshift</th>  </tr>
 					</thead>
@@ -13688,7 +13688,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="lexicographyofidioglossia" class="nowrap print95">
-					<thead>
+					<thead class="centred">
 						<tr class="weight4 toc-counter centred fixmobilefontsize">
 							<th colspan="3">Λεξικογραφ&#8055;α Ἑλληνικῶν μουσικῶν ἰδιογλῶσσιῶν<br /><em class="weight0">Lexikographía Hellēnikôn mousikôn ídioglôssiôn</em><br />A lexicography of Ancient Greek musical idioglossia</th>
 						</tr>
@@ -13909,7 +13909,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="24tetratiotable" class="tabular-oldstyle nowrap">
-					<thead>
+					<thead class="centred">
 						<tr><th colspan="8" class="accent weight4 fixmobilefontsize">24-tone equal temperament’s interval ratios</th></tr>
 						<tr class="accent weight2 petitecaps"><th>#</th><th>Interval</th><th colspan="4">Exact</th><th>Approximate</th><th>LPT</th></tr>
 					</thead>
@@ -13952,7 +13952,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table id="mesopotamianmodes" class="nopagebreak tabular-oldstyle weight5thickness centred">
-					<thead>
+					<thead class="centred">
 						<tr class="weight4 toc-counter"><th colspan="4">Mesopotamian modes</th></tr>
 						<tr class="accent weight2 petitecaps"><th>Akkadian</th><th>Translation</th><th>Greek</th><th>Modern</th></tr>
 					</thead>
@@ -14228,7 +14228,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 
 			<div class="mobilescroll">
 				<table class="nowrap centred tabular-oldstyle light" id="melakartanoteranges">
-					<thead>
+					<thead class="centred">
 						<tr class="toc-counter weight5"><th colspan="12">Mēḷakartā note ranges</th></tr>
 						<tr class="accent weight2">
 							<th class="petitecaps">Range</th><th class="leftborder"><em>a</em></th><th class="mediumleftborder">1</th><th>2</th><th>3</th><th class="leftborder"><em>b</em></th><th class="mediumleftborder">4</th><th class="leftborder"><em>c</em></th><th class="mediumleftborder">5</th><th>6</th><th>7</th>
@@ -14260,7 +14260,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			<p class="light">In twelve-tone equal temperament, by definition, heptatonic scales contain the root and six of the eleven other pitches. Above, we proved that 12-TET cannot contain heptatonic or pentatonic modes of limited transposition, enabling us to make the following calculations:</p>
 			<div class="mobilescroll">
 				<table id="12tetscalecountcalculation" class="curved centred normal tabular-oldstyle nowrap">
-					<thead>
+					<thead class="centred">
 					<tr class="weight5 toc-counter fixmobilefontsize"><th colspan="3">Counting pentatonic &amp; heptatonic scales &amp; modes</th></tr>
 					<tr class="accent weight2 petitecaps"><th>Scale type</th><th>Modes</th><th>Scales</th></tr>
 				</thead>
@@ -14283,7 +14283,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			<p class="light">As it turns out, 12-TET contains the following numbers of modes of each scale size:</p>
 
 			<table id="12tetscaledistribution" class="curved centred normal tabular-oldstyle nowrap">
-				<thead>
+				<thead class="centred">
 					<tr class="toc-counter weight5 fixmobilefontsize"><th colspan="3">12-TET mode counts</th></tr>
 					<tr class="accent weight2 petitecaps"><th colspan="2">Notes</th><th class="leftborder">Modes</th></tr>
 				</thead>
@@ -14303,7 +14303,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			<p class="light">Because sixteen scales are modes of limited transposition, however, we can’t simply divide each of those scale counts by the number of notes in the scale. The following table’s &ldquo;&minus;&rdquo; column denotes the number of missing modes. As mentioned above, counting truncations and the chromatic scale, 12-TET contains 16 discrete modes of limited transposition with 38 modes between them; if they were not modes of limited transposition, they’d have a total of 102 modes, so they’re short by 64. (2,048 + 64 = <a href="https://youtu.be/w5jwxrTqoEA" target="_blank" rel="noopener noreferrer" class="noprintlink">2,112</a><span class="linktext"> &#10216;youtu.<wbr />be<wbr />/w5jwxrTqoEA&#10217;</span>.)</p>
 
 			<table id="tableoflimitedtransposition" class="tabular-oldstyle centred">
-				<thead>
+				<thead class="centred">
 					<tr class="weight5 toc-counter fixmobilefontsize"><th colspan="6" class="nomobile" style="border-top-right-radius: 10px;">All modes of limited transposition</th><th colspan="3" class="mobileonly" style="border-top-left-radius: 10px;">Modes of limited transposition</th></tr>
 					<tr class="accent weight2 petitecaps"><th>#</th><th>Intervals</th><th>&minus;</th><th class="nomobile leftborder">#</th><th class="nomobile">Intervals</th><th class="nomobile">&minus;</th></tr>
 				</thead>
@@ -14552,7 +14552,7 @@ On an unrelated note, if rants about the letter combination ‘phth’ and subtl
 			<p class="light">Thus, with modes excluded, 12-tone equal temperament’s discrete scales break down as follows:</p>
 
 			<table id="discretescalecounts" class="tabular-oldstyle">
-				<thead>
+				<thead class="centred">
 					<tr><th class="weight5 toc-counter fixmobilefontsize" colspan="5">12-TET discrete scales</th></tr>
 					<tr class="weight2 accent petitecaps"><th colspan="4">Notes</th><th class="leftborder">Scales</th></tr>
 				</thead>

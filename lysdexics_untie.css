@@ -12,3 +12,7 @@ body, button, .fixheight {
 :is(.toc, .toclite, .tocliter, .toc7, .toc6, .toc5, .toc4, .toc3, .toc2, .toc1, .toc0, .overview) li {
 	line-height: 1.6;
 }
+.smallcaps, .petitecaps, td.petitecaps, th.petitecaps, li.petitecaps, .discography thead th, :is(span.composer, em.composer), .artist, .artistcredit, .performercredit, .composercredit, .subheading, spoiler.chronicles::before, spoiler.rubicon::before, spoiler.doctorwho::before, .dso-lps li::marker {
+	font-feature-settings: initial;
+	font-synthesis-small-caps: initial;
+}
